@@ -1,0 +1,706 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>וילת רוקס · צפת — אירוח מפואר לקבוצות ומשפחות גדולות</title>
+<meta name="description" content="וילת אבן היסטורית בלב צפת — 450 מ"ר · 12 חדרים · 5 מרפסות · 4 כניסות · גג עם נוף ישיר למירון ולציון הרשב"י. אירוח מפואר למשפחות גדולות, סופ"ש שבת, אירועים ופסטיבלים. החל מ-4,000₪ לסופ"ש.">
+<meta name="theme-color" content="#1a3a5c">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="וילת רוקס · צפת — אירוח מפואר לקבוצות ומשפחות גדולות">
+<meta property="og:description" content="450 מ"ר · 12 חדרים · גג עם נוף למירון ולרשב"י. החל מ-4,000₪ לסופ"ש.">
+<meta property="og:image" content="img/hi/hero-meron-view.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700;800&family=Frank+Ruhl+Libre:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+<link rel="preload" as="image" href="img/hi/hero-meron-view.png" fetchpriority="high">
+
+<style>
+  :root{
+    --stone-0:#fbf6ee;
+    --stone-1:#f1e8d8;
+    --stone-2:#e2d4bb;
+    --stone-3:#c2a878;
+    --ink:#241c14;
+    --ink-soft:#4a3d2b;
+    --blue:#1a3a5c;
+    --blue-deep:#0e2438;
+    --blue-soft:#3b6390;
+    --gold:#c89b3c;
+    --gold-soft:#e0b863;
+    --olive:#5b6b3a;
+    --whatsapp:#25d366;
+    --shadow:0 18px 50px -22px rgba(20,12,4,.45);
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Assistant', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+    color:var(--ink);
+    background:var(--stone-0);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block;height:auto}
+  a{color:inherit}
+  h1,h2,h3{font-family:'Frank Ruhl Libre', serif;letter-spacing:-.01em;line-height:1.15;margin:0}
+  .serif{font-family:'Cormorant Garamond', 'Frank Ruhl Libre', serif}
+
+  /* ===== NAV ===== */
+  .nav{
+    position:fixed;inset:0 0 auto 0;z-index:50;
+    backdrop-filter:saturate(140%) blur(10px);
+    background:rgba(251,246,238,.78);
+    border-bottom:1px solid rgba(36,28,20,.06);
+  }
+  .nav-inner{max-width:1200px;margin:0 auto;padding:.7rem 1rem;display:flex;align-items:center;gap:1rem;justify-content:space-between}
+  .brand{display:flex;align-items:center;gap:.55rem;text-decoration:none}
+  .brand-mark{
+    width:34px;height:34px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%, var(--gold-soft), var(--gold) 60%, var(--blue) 130%);
+    box-shadow:inset 0 0 0 2px rgba(255,255,255,.4), 0 4px 14px rgba(20,12,4,.25);
+  }
+  .brand-name{font-family:'Frank Ruhl Libre',serif;font-weight:700;font-size:1.1rem;color:var(--blue-deep)}
+  .brand-sub{font-size:.78rem;color:var(--ink-soft);margin-inline-start:.25rem}
+  .nav-links{display:none;gap:1.4rem;font-size:.95rem}
+  .nav-links a{text-decoration:none;color:var(--ink-soft)}
+  .nav-links a:hover{color:var(--blue)}
+  .lang{font-size:.85rem;text-decoration:none;border:1px solid rgba(36,28,20,.18);padding:.3rem .6rem;border-radius:99px;color:var(--ink-soft)}
+  @media (min-width:880px){ .nav-links{display:flex} }
+
+  /* ===== HERO ===== */
+  .hero{
+    position:relative;min-height:100svh;min-height:100vh;
+    display:flex;align-items:flex-end;
+    color:#fff;overflow:hidden;isolation:isolate;
+  }
+  .hero-bg{
+    position:absolute;inset:0;z-index:-2;
+    background:#000 url('img/hi/hero-meron-view.png') center 35%/cover no-repeat;
+    transform:scale(1.04);
+  }
+  .hero-bg::after{
+    content:"";position:absolute;inset:0;
+    background:
+      linear-gradient(180deg, rgba(14,36,56,.05) 0%, rgba(14,36,56,.0) 30%, rgba(14,36,56,.55) 70%, rgba(14,36,56,.88) 100%),
+      linear-gradient(90deg, rgba(14,36,56,.35), rgba(14,36,56,0) 40%);
+  }
+  .hero-inner{
+    position:relative;z-index:1;
+    max-width:1200px;width:100%;margin:0 auto;
+    padding:6rem 1.25rem 2.5rem;
+  }
+  .hero-eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    background:rgba(200,155,60,.18);
+    border:1px solid rgba(224,184,99,.6);
+    color:var(--gold-soft);
+    padding:.35rem .8rem;border-radius:99px;
+    font-weight:600;font-size:.85rem;letter-spacing:.04em;
+    backdrop-filter:blur(6px);
+  }
+  .hero-dot{width:6px;height:6px;border-radius:50%;background:var(--gold-soft);box-shadow:0 0 12px var(--gold-soft)}
+  .hero h1{
+    font-size:clamp(2.1rem, 6.5vw, 4.4rem);
+    font-weight:900;
+    margin:.9rem 0 .6rem;
+    text-shadow:0 4px 30px rgba(0,0,0,.5);
+    max-width:18ch;
+  }
+  .hero p.lede{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(1.15rem, 2.3vw, 1.55rem);
+    font-style:italic;
+    max-width:30ch;
+    margin:0 0 1.6rem;
+    color:rgba(255,255,255,.92);
+    text-shadow:0 2px 20px rgba(0,0,0,.5);
+  }
+  .hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}
+  .btn{
+    --bg:var(--blue);--fg:#fff;
+    display:inline-flex;align-items:center;gap:.55rem;
+    padding:.95rem 1.4rem;border-radius:99px;
+    background:var(--bg);color:var(--fg);
+    text-decoration:none;font-weight:700;font-size:1rem;
+    border:1px solid transparent;
+    box-shadow:0 8px 24px -8px rgba(0,0,0,.45);
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+  }
+  .btn:hover{transform:translateY(-1px);box-shadow:0 14px 32px -10px rgba(0,0,0,.55)}
+  .btn-wa{--bg:var(--whatsapp);--fg:#0a3a1a}
+  .btn-call{--bg:rgba(255,255,255,.12);--fg:#fff;border-color:rgba(255,255,255,.5);backdrop-filter:blur(10px)}
+  .btn-ghost{--bg:transparent;--fg:var(--blue);border-color:rgba(26,58,92,.35)}
+  .btn-gold{--bg:linear-gradient(180deg,var(--gold-soft),var(--gold));--fg:#241c14}
+  .btn svg{width:18px;height:18px}
+  .hero-meta{
+    margin-top:1.4rem;display:flex;flex-wrap:wrap;gap:.5rem .9rem;
+    font-size:.92rem;color:rgba(255,255,255,.85);
+  }
+  .hero-meta span{display:inline-flex;align-items:center;gap:.4rem}
+  .hero-meta i{width:5px;height:5px;border-radius:50%;background:var(--gold-soft);display:inline-block}
+
+  /* ===== SECTION SHELL ===== */
+  section{padding:5rem 1.25rem;position:relative}
+  .wrap{max-width:1180px;margin:0 auto}
+  .eyebrow{
+    display:inline-block;font-weight:700;font-size:.82rem;letter-spacing:.18em;
+    color:var(--gold);text-transform:uppercase;margin-bottom:.6rem;
+  }
+  h2.section-title{font-size:clamp(1.8rem, 4vw, 2.8rem);color:var(--blue-deep);margin-bottom:.6rem}
+  .section-lede{font-size:1.1rem;color:var(--ink-soft);max-width:60ch;margin:0 0 2.5rem}
+
+  /* ===== SPECS TILES ===== */
+  .specs-section{background:linear-gradient(180deg, var(--stone-0), var(--stone-1))}
+  .specs{
+    display:grid;gap:.9rem;
+    grid-template-columns:repeat(2,1fr);
+  }
+  @media (min-width:720px){ .specs{grid-template-columns:repeat(3,1fr)} }
+  @media (min-width:1040px){ .specs{grid-template-columns:repeat(6,1fr)} }
+  .spec{
+    background:#fff;border:1px solid var(--stone-2);
+    border-radius:var(--radius);padding:1.25rem 1rem;text-align:center;
+    box-shadow:var(--shadow);
+    transition:transform .2s ease;
+  }
+  .spec:hover{transform:translateY(-3px)}
+  .spec-num{font-family:'Frank Ruhl Libre',serif;font-size:2.2rem;font-weight:900;color:var(--blue-deep);line-height:1}
+  .spec-unit{font-size:.95rem;color:var(--gold);font-weight:700;letter-spacing:.04em}
+  .spec-label{font-size:.92rem;color:var(--ink-soft);margin-top:.4rem}
+
+  /* ===== STORY / TWO-COL ===== */
+  .story{display:grid;gap:2rem;align-items:center}
+  @media (min-width:880px){ .story{grid-template-columns:1.05fr .95fr;gap:3rem} }
+  .story-media{
+    border-radius:calc(var(--radius) + 6px);overflow:hidden;
+    box-shadow:var(--shadow);
+    aspect-ratio: 4 / 5;
+    background:var(--stone-2);
+  }
+  .story-media img{width:100%;height:100%;object-fit:cover}
+  .story-copy p{font-size:1.07rem;color:var(--ink-soft);margin:0 0 1rem}
+  .story-copy strong{color:var(--ink)}
+
+  /* ===== GALLERY ===== */
+  .gallery-section{background:var(--stone-1)}
+  .gallery{
+    display:grid;gap:.7rem;
+    grid-template-columns:repeat(2,1fr);
+  }
+  @media (min-width:720px){ .gallery{grid-template-columns:repeat(3,1fr);gap:.9rem} }
+  @media (min-width:1040px){ .gallery{grid-template-columns:repeat(4,1fr)} }
+  .gallery figure{margin:0;border-radius:14px;overflow:hidden;cursor:zoom-in;position:relative;background:var(--stone-2);box-shadow:0 10px 26px -14px rgba(20,12,4,.4)}
+  .gallery figure img{aspect-ratio:1/1;object-fit:cover;width:100%;height:100%;transition:transform .5s ease}
+  .gallery figure:hover img{transform:scale(1.05)}
+  .gallery .wide{grid-column:span 2}
+  .gallery .tall{grid-row:span 2}
+  .gallery .tall img{aspect-ratio:1/2}
+
+  /* ===== Lightbox ===== */
+  .lb{position:fixed;inset:0;background:rgba(10,15,22,.94);display:none;align-items:center;justify-content:center;z-index:120;padding:1rem}
+  .lb.open{display:flex}
+  .lb img{max-width:100%;max-height:90vh;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+  .lb-btn{position:absolute;top:1rem;background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3);width:44px;height:44px;border-radius:50%;font-size:1.4rem;cursor:pointer;display:flex;align-items:center;justify-content:center}
+  .lb-close{inset-inline-end:1rem}
+  .lb-prev{inset-inline-start:1rem;top:50%;transform:translateY(-50%)}
+  .lb-next{inset-inline-end:1rem;top:50%;transform:translateY(-50%)}
+
+  /* ===== FAMILIES / SAFED / EXPLORE ===== */
+  .families-section{background:var(--blue-deep);color:#fff;position:relative;overflow:hidden}
+  .families-section::before{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(900px 500px at 80% -10%, rgba(200,155,60,.25), transparent 60%),
+               radial-gradient(700px 500px at 0% 110%, rgba(59,99,144,.4), transparent 60%);
+    pointer-events:none;
+  }
+  .families-section h2{color:#fff}
+  .families-section .eyebrow{color:var(--gold-soft)}
+  .families-section .section-lede{color:rgba(255,255,255,.78)}
+  .feature-grid{display:grid;gap:1rem;grid-template-columns:1fr}
+  @media (min-width:720px){ .feature-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (min-width:1040px){ .feature-grid{grid-template-columns:repeat(3,1fr)} }
+  .feature{
+    background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);
+    border-radius:var(--radius);padding:1.5rem;
+    backdrop-filter:blur(8px);
+  }
+  .feature h3{font-size:1.25rem;margin-bottom:.5rem;color:var(--gold-soft)}
+  .feature p{margin:0;color:rgba(255,255,255,.8);font-size:1rem}
+  .feature .ico{font-size:1.8rem;margin-bottom:.7rem;display:block}
+
+  /* ===== SAFED ===== */
+  .safed-section{position:relative;overflow:hidden;background:linear-gradient(180deg, var(--stone-1), var(--stone-0))}
+  .safed-grid{display:grid;gap:1.2rem}
+  @media (min-width:720px){ .safed-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (min-width:1040px){ .safed-grid{grid-template-columns:repeat(3,1fr)} }
+  .safed-card{
+    background:#fff;border-radius:var(--radius);padding:1.6rem;
+    border:1px solid var(--stone-2);box-shadow:var(--shadow);
+  }
+  .safed-card h3{color:var(--blue-deep);font-size:1.25rem;margin-bottom:.4rem;display:flex;align-items:center;gap:.5rem}
+  .safed-card h3 .badge{
+    font-size:.7rem;background:var(--gold-soft);color:#241c14;
+    padding:.18rem .55rem;border-radius:99px;font-family:'Assistant',sans-serif;font-weight:700;letter-spacing:.04em;
+  }
+  .safed-card ul{margin:.6rem 0 0;padding:0;list-style:none}
+  .safed-card li{padding:.4rem 0;border-bottom:1px dashed var(--stone-2);color:var(--ink-soft);font-size:.97rem}
+  .safed-card li:last-child{border-bottom:none}
+  .safed-card li b{color:var(--ink);font-weight:600}
+  .safed-card li .approx{color:var(--gold);font-weight:700;font-size:.85rem}
+
+  /* ===== PRICING / INQUIRY ===== */
+  .pricing-section{
+    background:linear-gradient(135deg, var(--blue) 0%, var(--blue-deep) 100%);
+    color:#fff;position:relative;overflow:hidden;
+  }
+  .pricing-section::before{
+    content:"";position:absolute;inset:0;
+    background:url('img/hi/balcony-mountain-view.webp') center/cover no-repeat;
+    opacity:.12;mix-blend-mode:luminosity;
+  }
+  .pricing-grid{display:grid;gap:2rem;align-items:center;position:relative}
+  @media (min-width:880px){ .pricing-grid{grid-template-columns:1fr 1fr;gap:3rem} }
+  .price-tag{font-family:'Frank Ruhl Libre',serif;font-size:clamp(2.6rem,7vw,4.4rem);font-weight:900;line-height:1;color:#fff}
+  .price-tag span{color:var(--gold-soft);font-size:.55em;display:inline-block;margin-inline-start:.4rem}
+  .price-from{display:inline-block;color:var(--gold-soft);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.85rem;margin-bottom:.5rem}
+  .pricing-section h2{color:#fff}
+  .pricing-section p{color:rgba(255,255,255,.82);font-size:1.08rem;max-width:45ch}
+  .inquiry-card{
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);
+    border-radius:24px;padding:2rem;backdrop-filter:blur(10px);
+  }
+  .inquiry-card h3{font-size:1.4rem;margin-bottom:1rem;color:#fff}
+  .inquiry-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+  .contact-line{display:flex;align-items:center;gap:.7rem;color:rgba(255,255,255,.95);font-size:1.08rem;margin:.7rem 0}
+  .contact-line strong{color:#fff;font-weight:700}
+  .contact-line .ico{
+    width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.12);
+    display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.25);
+  }
+
+  /* ===== FAQ ===== */
+  .faq-section{background:var(--stone-1)}
+  .faq{max-width:880px;margin:0 auto}
+  details.faq-item{
+    background:#fff;border:1px solid var(--stone-2);border-radius:14px;
+    padding:1.1rem 1.3rem;margin-bottom:.7rem;box-shadow:0 6px 18px -12px rgba(20,12,4,.3);
+  }
+  details summary{cursor:pointer;font-weight:700;color:var(--blue-deep);font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";font-size:1.4rem;color:var(--gold);transition:transform .2s ease}
+  details[open] summary::after{content:"−"}
+  details p{margin:.8rem 0 0;color:var(--ink-soft);font-size:1rem}
+
+  /* ===== MAP / FOOTER ===== */
+  .map-section{padding:0;background:#000}
+  .map-wrap{position:relative}
+  .map-wrap iframe{display:block;width:100%;height:420px;border:0;filter:saturate(1.05) contrast(1.02)}
+  .map-overlay{
+    position:absolute;inset-block-start:1rem;inset-inline-start:1rem;
+    background:rgba(255,255,255,.95);padding:1rem 1.2rem;border-radius:14px;
+    max-width:280px;box-shadow:var(--shadow);
+  }
+  .map-overlay h3{color:var(--blue-deep);font-size:1.1rem;margin-bottom:.3rem}
+  .map-overlay p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+  footer{background:var(--blue-deep);color:rgba(255,255,255,.75);padding:3rem 1.25rem 6rem;text-align:center;font-size:.95rem}
+  footer a{color:var(--gold-soft);text-decoration:none}
+  footer p{margin:.4rem 0}
+
+  /* ===== STICKY MOBILE CTA ===== */
+  .sticky-cta{
+    position:fixed;inset-inline:0;inset-block-end:0;z-index:60;
+    padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom));
+    background:linear-gradient(180deg, rgba(251,246,238,.0), rgba(251,246,238,.96) 30%);
+    display:flex;gap:.55rem;
+  }
+  .sticky-cta .btn{flex:1;justify-content:center;padding:.95rem 1rem;font-size:1rem}
+  @media (min-width:880px){ .sticky-cta{display:none} }
+
+  /* ===== UTIL ===== */
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .8s ease, transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<!-- ========== NAV ========== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="brand" aria-label="וילת רוקס צפת">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>
+        <span class="brand-name">רוקס · צפת</span>
+        <span class="brand-sub">וילת אבן · נוף למירון</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="#house">הבית</a>
+      <a href="#gallery">גלריה</a>
+      <a href="#safed">צפת והסביבה</a>
+      <a href="#pricing">מחירים</a>
+      <a href="#faq">שאלות</a>
+    </div>
+    <a href="en/" class="lang" aria-label="English">EN</a>
+  </div>
+</nav>
+
+<!-- ========== HERO ========== -->
+<header class="hero">
+  <div class="hero-bg" role="img" aria-label="נוף הגג של הבית — מבט פתוח אל הר מירון וציון הרשב״י"></div>
+  <div class="hero-inner">
+    <span class="hero-eyebrow"><span class="hero-dot"></span> צפת · רחוב הפלמ״ח 68</span>
+    <h1>וילת אבן בלב צפת,<br>נוף ישיר למירון.</h1>
+    <p class="lede">450 מ״ר · 12 חדרים · 5 מרפסות · 4 כניסות · גג עם פנורמה אל הר מירון וציון הרשב״י.</p>
+    <div class="hero-cta">
+      <a class="btn btn-wa" href="https://wa.me/972544484285?text=%D7%94%D7%99%D7%99%20%D7%A9%D7%A8%D7%99%D7%AA%2C%20%D7%A0%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%95%D7%99%D7%9C%D7%94%20%D7%91%D7%A6%D7%A4%D7%AA" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163A11.867 11.867 0 010 11.5C0 5.15 5.15 0 11.5 0 17.85 0 23 5.15 23 11.5S17.85 23 11.5 23a11.87 11.87 0 01-5.67-1.444L0 24l.057-.001zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.881.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.881-.001 2.225.651 3.891 1.746 5.634L2.94 18.16l1.714-.531zM17 14.5c-.05-.3-.18-.5-.5-.7-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.15-.7.15-.2.3-.8 1-1 1.2-.2.2-.4.3-.7.1-.3-.15-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6.13-.13.3-.35.4-.5.15-.2.2-.3.3-.5.1-.2.05-.4 0-.5-.05-.15-.7-1.6-.9-2.2-.2-.5-.45-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 .95-1 2.4 0 1.45 1.05 2.8 1.2 3 .15.2 2.05 3.2 5 4.45 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.15-1.2z"/></svg>
+        וואטסאפ לשרית
+      </a>
+      <a class="btn btn-call" href="tel:+972544484285">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.05-.24c1.12.45 2.32.69 3.54.69a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.22.24 2.42.69 3.54a1 1 0 01-.24 1.05l-2.33 2.2z"/></svg>
+        054-448-4285
+      </a>
+    </div>
+    <div class="hero-meta">
+      <span><i></i> החל מ-4,000₪ לסופ״ש</span>
+      <span><i></i> מתאים ל-3 משפחות ויותר</span>
+      <span><i></i> בלב העיר העתיקה</span>
+    </div>
+  </div>
+</header>
+
+<!-- ========== SPECS ========== -->
+<section class="specs-section" id="house">
+  <div class="wrap">
+    <span class="eyebrow">הבית</span>
+    <h2 class="section-title">בית אבן עתיק, בקנה מידה גדול.</h2>
+    <p class="section-lede">בית מקומי, חם וגדול במיוחד — נבנה במשך דורות מאבן צפתית מקורית, ועוצב מחדש בסגנון בוהו-שיק עם רהיטי עץ, מרבדים טבעיים, מקלחות ושירותים מודרניים.</p>
+    <div class="specs">
+      <div class="spec"><div class="spec-num">450</div><div class="spec-unit">מ״ר</div><div class="spec-label">שטח כולל</div></div>
+      <div class="spec"><div class="spec-num">12</div><div class="spec-unit">חדרים</div><div class="spec-label">מספיק לקבוצה גדולה</div></div>
+      <div class="spec"><div class="spec-num">5</div><div class="spec-unit">מרפסות</div><div class="spec-label">לשבת, להוסטינג, לאוויר</div></div>
+      <div class="spec"><div class="spec-num">4</div><div class="spec-unit">כניסות</div><div class="spec-label">פרטיות לכל משפחה</div></div>
+      <div class="spec"><div class="spec-num">1</div><div class="spec-unit">גג</div><div class="spec-label">נוף ישיר למירון</div></div>
+      <div class="spec"><div class="spec-num">∞</div><div class="spec-unit">שקט</div><div class="spec-label">לב צפת, רגליים מהמרכז</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== STORY / FAMILIES ========== -->
+<section class="families-section reveal">
+  <div class="wrap">
+    <span class="eyebrow">למשפחות גדולות, לקבוצות, לחגיגות</span>
+    <h2 class="section-title">בית אחד שמכיל את כולם.</h2>
+    <p class="section-lede">קשה למצוא בצפת בית בסדר גודל כזה — שיש בו מקום לסבא וסבתא, להורים, ולכל הנכדים, בלי לוותר על פרטיות. ארבע כניסות נפרדות, חמש מרפסות, וגג שמרגיש כמו במה פתוחה אל ההרים.</p>
+    <div class="feature-grid">
+      <div class="feature">
+        <span class="ico">🏡</span>
+        <h3>4 כניסות נפרדות</h3>
+        <p>כל משפחה בכניסה משלה — שקט בלילה, גמישות בשבת, ושטח פרטי לכל אחד.</p>
+      </div>
+      <div class="feature">
+        <span class="ico">🌿</span>
+        <h3>5 מרפסות</h3>
+        <p>בוקר עם קפה במרפסת, ערב עם יין מתחת לפנס קש, ושקיעה משותפת בגג.</p>
+      </div>
+      <div class="feature">
+        <span class="ico">⛰️</span>
+        <h3>גג עם נוף לרשב״י</h3>
+        <p>הגג האחורי פתוח אל מירון וציון רבי שמעון בר יוחאי. מקום של תפילה, של ל״ג בעומר, של זריחות.</p>
+      </div>
+      <div class="feature">
+        <span class="ico">🕯️</span>
+        <h3>שבת ואירוח גדול</h3>
+        <p>הסלון והגג מארחים בקלות שולחנות שבת ארוכים, סדרים, בריתות, ובת/בר מצוות.</p>
+      </div>
+      <div class="feature">
+        <span class="ico">🛁</span>
+        <h3>אווירה בוהו-שיק</h3>
+        <p>קירות אבן חשופים, רצפות עץ חמות, רהיטים מנומרים, מקלחות מודרניות וג׳קוזי מעוצב בתוך גינה.</p>
+      </div>
+      <div class="feature">
+        <span class="ico">🚶</span>
+        <h3>בלב הכל</h3>
+        <p>בית כנסת האר״י, רחוב ירושלים, רובע האמנים והקבר העתיק — דקות הליכה. הבית בלב צפת, לא בפאתי העיר.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== STORY 2-COL ========== -->
+<section>
+  <div class="wrap story reveal">
+    <div class="story-media">
+      <img src="img/hi/bedroom-willow.jpg" alt="חדר שינה רך עם טפט ערבה, מנורת קיר נחושת וריהוט עץ חם" loading="lazy">
+    </div>
+    <div class="story-copy">
+      <span class="eyebrow">החוויה</span>
+      <h2 class="section-title">צפת שכבר חלמתם עליה.</h2>
+      <p>הבית הוא יותר מאשר נוף ומ״ר. הוא <strong>הרגשה</strong> — של אבן חמה לרגליים, של חלונות גבוהים אל ההרים, של עץ ופלסטר ופנסי קש, של מטבח שבו אפשר באמת לבשל לכל החבורה.</p>
+      <p>בבוקר אתם יוצאים מאחת הכניסות לרחוב הפלמ״ח, פוסעים שני רחובות אל בית הכנסת האר״י, שותים קפה בבית הקפה הקטן ברחוב ירושלים, ובערב חוזרים אל הגג — לראות איך ההרים נצבעים בכתום, וקול תפילה מבית כנסת רחוק עולה באוויר.</p>
+      <p>זה לא צימר. זה <strong>בית בלב צפת</strong>.</p>
+      <a class="btn btn-gold" href="https://wa.me/972544484285" target="_blank" rel="noopener">בדקו זמינות לסופ״ש →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== GALLERY ========== -->
+<section class="gallery-section" id="gallery">
+  <div class="wrap">
+    <span class="eyebrow">הגלריה</span>
+    <h2 class="section-title">הציצו פנימה.</h2>
+    <p class="section-lede">חדרי שינה, מטבחים, מרפסות, ג׳קוזי בגינה — ובעיקר, הגג. לחצו על כל תמונה להגדלה.</p>
+    <div class="gallery" id="grid">
+      <figure class="wide tall"><img src="img/hi/balcony-mountain-view.webp" alt="מרפסת עם נוף יום לרי הגליל"></figure>
+      <figure><img src="img/hi/spa-bath.jpg" alt="ג׳קוזי מעוצב בתוך גינה פנימית"></figure>
+      <figure><img src="img/hi/bedroom-willow.jpg" alt="חדר שינה בוהו עם טפט ערבה"></figure>
+      <figure><img src="img/hi/kitchen.webp" alt="מטבח גדול עם תקרת עץ ונברשת"></figure>
+      <figure><img src="img/hi/terrace-night.jpg" alt="מרפסת בלילה עם פנס קש ענק והמיק"></figure>
+      <figure><img src="img/hi/hallway-arches.jpg" alt="פרוזדור עם קשתות אבן וקיר צהוב חם"></figure>
+      <figure><img src="img/hi/entryway-stone-arch.jpg" alt="כניסה עם קשת אבן ושולחן זכוכית"></figure>
+      <figure><img src="img/hi/terrace-hammock-day.jpg" alt="טרסה ביום עם המיק ושולחן"></figure>
+      <figure><img src="img/hi/living-bedroom-loft.webp" alt="פינת מנוחה עם שטיח עגול ועץ"></figure>
+      <figure><img src="img/hi/bedroom-nook.jpg" alt="פינת עבודה עם תריס וטפט ערבה"></figure>
+      <figure><img src="img/hi/bathroom-1.jpg" alt="חדר רחצה מרווח עם דלת אדומה"></figure>
+      <figure><img src="img/hi/kitchen-detail.jpg" alt="פינת מטבח עם סלסלות לחם וקירות אבן"></figure>
+      <figure><img src="img/hi/view-day-rooftop.webp" alt="נוף יומי מהגג אל ההרים"></figure>
+      <figure><img src="img/hi/exterior-stone-house.png" alt="חזית הבית מאבן צפתית"></figure>
+      <figure><img src="img/hi/interior-01.avif" alt="פנים הבית"></figure>
+      <figure><img src="img/hi/interior-02.avif" alt="פנים הבית"></figure>
+      <figure><img src="img/hi/interior-03.avif" alt="פנים הבית"></figure>
+      <figure><img src="img/hi/interior-04.avif" alt="פנים הבית"></figure>
+      <figure><img src="img/hi/interior-05.avif" alt="פנים הבית"></figure>
+      <figure><img src="img/hi/interior-06.avif" alt="פנים הבית"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SAFED & EXPLORE ========== -->
+<section class="safed-section" id="safed">
+  <div class="wrap">
+    <span class="eyebrow">מסביב לבית</span>
+    <h2 class="section-title">צפת, גליל, מירון — בתוך טווח הליכה ונסיעה קצרה.</h2>
+    <p class="section-lede">צפת היא אחת מארבע ערי הקודש, מרכז הקבלה העולמי, בגובה כ-900 מטר עם אוויר הררי. סביבה — כל הגליל העליון. דקות מהבית.</p>
+
+    <div class="safed-grid">
+      <div class="safed-card">
+        <h3>קודש ורוח <span class="badge">בעיר העתיקה</span></h3>
+        <ul>
+          <li><b>בית הכנסת האר״י האשכנזי</b> והאר״י הספרדי</li>
+          <li><b>בית הכנסת אבוהב</b> — וספר תורתו המפורסם</li>
+          <li><b>בית הכנסת יוסף קארו</b> — מחבר השולחן ערוך</li>
+          <li><b>בית הקברות העתיק</b> — האר״י, יוסף קארו, שלמה אלקבץ</li>
+          <li><b>מצודת צפת</b> — תצפית פנורמית מנקודה גבוהה</li>
+        </ul>
+      </div>
+      <div class="safed-card">
+        <h3>קסם העיר העתיקה</h3>
+        <ul>
+          <li><b>רובע האמנים</b> — גלריות, נרות צפת ויודאיקה</li>
+          <li><b>רחוב ירושלים (המדרחוב)</b> — קפה, בוטיקים, גלריות</li>
+          <li><b>בלה</b> — מאפייה אגדית <span class="approx">(אישור בקרוב)</span></li>
+          <li><b>מחלבת המאירי</b> — גבינת צפת המקורית</li>
+          <li>ערבים של קלייזמר ואור פנסים על מדרגות אבן</li>
+        </ul>
+      </div>
+      <div class="safed-card">
+        <h3>נסיעות קצרות <span class="badge">מהבית</span></h3>
+        <ul>
+          <li><b>מירון וציון הרשב״י</b> <span class="approx">~20 דק׳</span></li>
+          <li><b>ראש פינה</b> — מושבה ציורית <span class="approx">~15 דק׳</span></li>
+          <li><b>הכנרת וטבריה</b> <span class="approx">~30-40 דק׳</span></li>
+          <li><b>שמורת החולה</b> — נדידת ציפורים <span class="approx">~30 דק׳</span></li>
+          <li><b>החרמון</b> — אתר חורף <span class="approx">~1-1.5 שעה</span></li>
+          <li><b>יקבי הגליל ובית הכנסת בר-עם</b></li>
+        </ul>
+      </div>
+      <div class="safed-card">
+        <h3>טבע ומסלולים</h3>
+        <ul>
+          <li><b>יער ביריה ומצודת ביריה</b> — מסלולי הליכה</li>
+          <li><b>נחל עמוד</b> — אחד היפים בגליל</li>
+          <li><b>הר ארבל</b> — תצפית על הכנרת</li>
+          <li><b>מסלולי אופניים</b> בהרי מירון</li>
+        </ul>
+      </div>
+      <div class="safed-card">
+        <h3>מועדים בשיא</h3>
+        <ul>
+          <li><b>ל״ג בעומר במירון</b> — מתפללים מכאן ויוצאים רגלית</li>
+          <li><b>פסטיבל הקלייזמר</b> בקיץ — כל העיר במוזיקה</li>
+          <li><b>שבת בצפת</b> — מנגינות, אורות, שקט</li>
+          <li>קיץ קריר על ההר, חורף פריך, ולפעמים שלג</li>
+        </ul>
+      </div>
+      <div class="safed-card">
+        <h3>שבת מוכנה לבוא</h3>
+        <ul>
+          <li><b>מרחק הליכה</b> מבתי כנסת ומרכז העיר העתיקה</li>
+          <li>מטבח גדול לקבלת שבת לכל החבורה</li>
+          <li>אזור עירוב — <span class="approx">אישור עם שרית</span></li>
+          <li>פלטה / כירה / שעון שבת — <span class="approx">אישור עם שרית</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PRICING / INQUIRY ========== -->
+<section class="pricing-section" id="pricing">
+  <div class="wrap pricing-grid">
+    <div>
+      <span class="eyebrow" style="color:var(--gold-soft)">מחירים</span>
+      <h2 class="section-title">סופ״ש אחד — וכבר אתם רוצים לחזור.</h2>
+      <span class="price-from">החל מ</span>
+      <div class="price-tag">4,000₪ <span>לסופ״ש</span></div>
+      <p>המחיר משתנה לפי עונה, מספר אורחים וכמות לילות. אנחנו עונים תוך שעות — לפעמים תוך דקות. שלחו הודעה בוואטסאפ או התקשרו לשרית.</p>
+    </div>
+    <div class="inquiry-card">
+      <h3>פנו אל שרית</h3>
+      <div class="contact-line">
+        <span class="ico">📞</span>
+        <span><strong>054-448-4285</strong> · שרית</span>
+      </div>
+      <div class="contact-line">
+        <span class="ico">📍</span>
+        <span>רחוב הפלמ״ח 68, צפת</span>
+      </div>
+      <div class="contact-line">
+        <span class="ico">💬</span>
+        <span>וואטסאפ — מענה תוך שעות</span>
+      </div>
+      <div class="inquiry-row">
+        <a class="btn btn-wa" href="https://wa.me/972544484285?text=%D7%94%D7%99%D7%99%20%D7%A9%D7%A8%D7%99%D7%AA%2C%20%D7%A0%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%95%D7%99%D7%9C%D7%94%20%D7%91%D7%A6%D7%A4%D7%AA" target="_blank" rel="noopener">פנייה בוואטסאפ</a>
+        <a class="btn btn-call" href="tel:+972544484285" style="background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.4)">התקשרו עכשיו</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section class="faq-section" id="faq">
+  <div class="wrap">
+    <span class="eyebrow">שאלות נפוצות</span>
+    <h2 class="section-title">דברים שטוב לדעת לפני הזמנה.</h2>
+    <p class="section-lede">פרטים סופיים נסגרים מול שרית — חלקנו כאן את העיקר.</p>
+    <div class="faq">
+      <details class="faq-item"><summary>כמה אורחים הבית מארח?</summary><p>הבית בנוי לקבוצות גדולות ולכמה משפחות יחד — קיבולת מדויקת תיסגר מול שרית לפי ההרכב שלכם.</p></details>
+      <details class="faq-item"><summary>האם המטבח כשר?</summary><p>פרטי כשרות ומענה לכוסות שבת, פלטה/כירה ועירוב — נסגרים מול שרית לפני ההזמנה.</p></details>
+      <details class="faq-item"><summary>איפה חונים? יש חניה?</summary><p>בצפת העתיקה החניה צמודה לרחובות הקרובים. הפרטים המעודכנים — מול שרית.</p></details>
+      <details class="faq-item"><summary>צ׳ק-אין / צ׳ק-אאוט?</summary><p>שעות הכניסה והיציאה גמישות יחסית. נסגר מול שרית בעת ההזמנה.</p></details>
+      <details class="faq-item"><summary>אפשר אירועים? בר/בת מצווה? ברית?</summary><p>בהחלט — הבית בנוי בדיוק לחגיגות גדולות. שולחנות שבת ארוכים, גג לאירוח, מטבח גדול.</p></details>
+      <details class="faq-item"><summary>איך מבצעים תשלום? מקדמה?</summary><p>פרטי תשלום, מקדמה ומדיניות ביטולים נסגרים אישית מול שרית — אנחנו לא מבצעים תשלום אונליין.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ========== MAP ========== -->
+<section class="map-section" id="map" aria-label="מפה">
+  <div class="map-wrap">
+    <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+      src="https://www.google.com/maps?q=HaPalmach+68+Safed&output=embed"></iframe>
+    <div class="map-overlay">
+      <h3>רחוב הפלמ״ח 68, צפת</h3>
+      <p>בלב העיר העתיקה — דקות הליכה מבתי הכנסת ההיסטוריים ורחוב ירושלים.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+  <p><strong>וילת רוקס · צפת</strong></p>
+  <p>רחוב הפלמ״ח 68, צפת · שרית · <a href="tel:+972544484285">054-448-4285</a> · <a href="https://wa.me/972544484285" target="_blank" rel="noopener">וואטסאפ</a></p>
+  <p style="margin-top:1.4rem;font-size:.85rem;opacity:.65">© <span id="yr"></span> כל הזכויות שמורות.</p>
+</footer>
+
+<!-- ========== STICKY MOBILE CTA ========== -->
+<div class="sticky-cta">
+  <a class="btn btn-wa" href="https://wa.me/972544484285" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M.057 24l1.687-6.163A11.867 11.867 0 010 11.5C0 5.15 5.15 0 11.5 0 17.85 0 23 5.15 23 11.5S17.85 23 11.5 23a11.87 11.87 0 01-5.67-1.444L0 24l.057-.001z"/></svg>
+    וואטסאפ
+  </a>
+  <a class="btn btn-call" href="tel:+972544484285" style="background:var(--blue);color:#fff;border-color:transparent">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.05-.24c1.12.45 2.32.69 3.54.69a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.22.24 2.42.69 3.54a1 1 0 01-.24 1.05l-2.33 2.2z"/></svg>
+    התקשרו
+  </a>
+</div>
+
+<!-- ========== LIGHTBOX ========== -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="תצוגה מוגדלת">
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="הקודמת">‹</button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-btn lb-next" id="lbNext" aria-label="הבאה">›</button>
+  <button class="lb-btn lb-close" id="lbClose" aria-label="סגור">×</button>
+</div>
+
+<script>
+  // year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // reveal on scroll
+  const io = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // lightbox
+  const lb = document.getElementById('lb');
+  const lbImg = document.getElementById('lbImg');
+  const figs = Array.from(document.querySelectorAll('#grid figure img'));
+  let idx = 0;
+  function open(i){ idx=(i+figs.length)%figs.length; lbImg.src = figs[idx].src; lbImg.alt = figs[idx].alt; lb.classList.add('open'); document.body.style.overflow='hidden'; }
+  function close(){ lb.classList.remove('open'); document.body.style.overflow=''; }
+  figs.forEach((img,i)=>img.parentElement.addEventListener('click',()=>open(i)));
+  document.getElementById('lbPrev').onclick = ()=>open(idx-1);
+  document.getElementById('lbNext').onclick = ()=>open(idx+1);
+  document.getElementById('lbClose').onclick = close;
+  lb.addEventListener('click', e=>{ if(e.target===lb) close(); });
+  document.addEventListener('keydown', e=>{
+    if(!lb.classList.contains('open')) return;
+    if(e.key==='Escape') close();
+    if(e.key==='ArrowLeft') open(idx+1);   // RTL: left = next
+    if(e.key==='ArrowRight') open(idx-1);  // RTL: right = prev
+  });
+</script>
+
+<!-- JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LodgingBusiness",
+  "name":"וילת רוקס צפת",
+  "image":"img/hi/hero-meron-view.png",
+  "telephone":"+972544484285",
+  "priceRange":"₪₪₪",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"רחוב הפלמ\"ח 68",
+    "addressLocality":"צפת",
+    "addressCountry":"IL"
+  },
+  "numberOfRooms":12,
+  "amenityFeature":[
+    {"@type":"LocationFeatureSpecification","name":"גג עם נוף למירון","value":true},
+    {"@type":"LocationFeatureSpecification","name":"4 כניסות נפרדות","value":true},
+    {"@type":"LocationFeatureSpecification","name":"5 מרפסות","value":true}
+  ],
+  "makesOffer":{
+    "@type":"Offer",
+    "priceCurrency":"ILS",
+    "price":"4000",
+    "description":"החל מ-4,000₪ לסופ\"ש"
+  }
+}
+</script>
+
+</body>
+</html>
