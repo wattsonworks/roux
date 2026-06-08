@@ -1,0 +1,938 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ROUX · Safed — A Luxury Stone Villa for Big Families & Groups</title>
+<meta name="description" content="A historic stone villa in the heart of Safed (Tzfat) — 450 sqm · 12 rooms · 5 balconies around an open-sky Khan courtyard · 4 entrances · views toward Mount Meron & the tomb of Rashbi. Luxury hosting for large families, Shabbat weekends, events and festivals. From 4,000₪ / weekend.">
+<meta name="theme-color" content="#1a3a5c">
+
+<link rel="canonical" href="https://wattsonworks.github.io/roux/en/">
+<link rel="alternate" hreflang="he" href="https://wattsonworks.github.io/roux/">
+<link rel="alternate" hreflang="en" href="https://wattsonworks.github.io/roux/en/">
+<link rel="alternate" hreflang="x-default" href="https://wattsonworks.github.io/roux/">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="he_IL">
+<meta property="og:title" content="ROUX · Safed — A Luxury Stone Villa for Big Families & Groups">
+<meta property="og:description" content="450 sqm · 12 rooms · 5 balconies around an open-sky Khan courtyard · views to Meron & Rashbi. From 4,000₪ / weekend.">
+<meta property="og:image" content="https://wattsonworks.github.io/roux/img/hi/hero-meron-view.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700;800&family=Frank+Ruhl+Libre:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+<link rel="preload" as="image" href="../img/hi/hero-meron-view.png" fetchpriority="high">
+
+<style>
+  :root{
+    --stone-0:#fbf6ee;
+    --stone-1:#f1e8d8;
+    --stone-2:#e2d4bb;
+    --stone-3:#c2a878;
+    --ink:#241c14;
+    --ink-soft:#4a3d2b;
+    --blue:#1a3a5c;
+    --blue-deep:#0e2438;
+    --blue-soft:#3b6390;
+    --gold:#c89b3c;
+    --gold-soft:#e0b863;
+    --olive:#5b6b3a;
+    --whatsapp:#25d366;
+    --shadow:0 18px 50px -22px rgba(20,12,4,.45);
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Assistant', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+    color:var(--ink);
+    background:var(--stone-0);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block;height:auto}
+  a{color:inherit}
+  h1,h2,h3{font-family:'Frank Ruhl Libre', serif;letter-spacing:-.01em;line-height:1.15;margin:0}
+  .serif{font-family:'Cormorant Garamond', 'Frank Ruhl Libre', serif}
+
+  /* ===== NAV ===== */
+  .nav{
+    position:fixed;inset:0 0 auto 0;z-index:50;
+    backdrop-filter:saturate(140%) blur(10px);
+    background:rgba(251,246,238,.78);
+    border-bottom:1px solid rgba(36,28,20,.06);
+  }
+  .nav-inner{max-width:1200px;margin:0 auto;padding:.7rem 1rem;display:flex;align-items:center;gap:1rem;justify-content:space-between}
+  .brand{display:flex;align-items:center;gap:.55rem;text-decoration:none}
+  .brand-mark{
+    width:34px;height:34px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%, var(--gold-soft), var(--gold) 60%, var(--blue) 130%);
+    box-shadow:inset 0 0 0 2px rgba(255,255,255,.4), 0 4px 14px rgba(20,12,4,.25);
+  }
+  .brand-name{font-family:'Frank Ruhl Libre',serif;font-weight:700;font-size:1.1rem;color:var(--blue-deep)}
+  .brand-sub{font-size:.78rem;color:var(--ink-soft);margin-inline-start:.25rem}
+  .nav-links{display:none;gap:1.4rem;font-size:.95rem}
+  .nav-links a{text-decoration:none;color:var(--ink-soft)}
+  .nav-links a:hover{color:var(--blue)}
+  .lang{font-size:.85rem;text-decoration:none;border:1px solid rgba(36,28,20,.18);padding:.3rem .6rem;border-radius:99px;color:var(--ink-soft)}
+  @media (min-width:880px){ .nav-links{display:flex} }
+
+  /* ===== HERO ===== */
+  .hero{
+    position:relative;min-height:100svh;min-height:100vh;
+    display:flex;align-items:flex-end;
+    color:#fff;overflow:hidden;isolation:isolate;
+  }
+  .hero-bg{
+    position:absolute;inset:0;z-index:-2;
+    background:#000 url('../img/hi/hero-meron-view.png') center 35%/cover no-repeat;
+    transform:scale(1.04);
+  }
+  .hero-bg::after{
+    content:"";position:absolute;inset:0;
+    background:
+      linear-gradient(180deg, rgba(14,36,56,.05) 0%, rgba(14,36,56,.0) 30%, rgba(14,36,56,.55) 70%, rgba(14,36,56,.88) 100%),
+      linear-gradient(90deg, rgba(14,36,56,.35), rgba(14,36,56,0) 40%);
+  }
+  .hero-inner{
+    position:relative;z-index:1;
+    max-width:1200px;width:100%;margin:0 auto;
+    padding:6rem 1.25rem 2.5rem;
+  }
+  .hero-eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    background:rgba(200,155,60,.18);
+    border:1px solid rgba(224,184,99,.6);
+    color:var(--gold-soft);
+    padding:.35rem .8rem;border-radius:99px;
+    font-weight:600;font-size:.85rem;letter-spacing:.04em;
+    backdrop-filter:blur(6px);
+  }
+  .hero-dot{width:6px;height:6px;border-radius:50%;background:var(--gold-soft);box-shadow:0 0 12px var(--gold-soft)}
+  .hero h1{
+    font-size:clamp(2.1rem, 6.5vw, 4.4rem);
+    font-weight:900;
+    margin:.9rem 0 .6rem;
+    text-shadow:0 4px 30px rgba(0,0,0,.5);
+    max-width:18ch;
+  }
+  .hero p.lede{
+    font-family:'Cormorant Garamond',serif;
+    font-size:clamp(1.15rem, 2.3vw, 1.55rem);
+    font-style:italic;
+    max-width:34ch;
+    margin:0 0 1.6rem;
+    color:rgba(255,255,255,.92);
+    text-shadow:0 2px 20px rgba(0,0,0,.5);
+  }
+  .hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center}
+  .btn{
+    --bg:var(--blue);--fg:#fff;
+    display:inline-flex;align-items:center;gap:.55rem;
+    padding:.95rem 1.4rem;border-radius:99px;
+    background:var(--bg);color:var(--fg);
+    text-decoration:none;font-weight:700;font-size:1rem;
+    border:1px solid transparent;
+    box-shadow:0 8px 24px -8px rgba(0,0,0,.45);
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+  }
+  .btn:hover{transform:translateY(-1px);box-shadow:0 14px 32px -10px rgba(0,0,0,.55)}
+  .btn-wa{--bg:var(--whatsapp);--fg:#0a3a1a}
+  .btn-call{--bg:rgba(255,255,255,.12);--fg:#fff;border-color:rgba(255,255,255,.5);backdrop-filter:blur(10px)}
+  .btn-ghost{--bg:transparent;--fg:var(--blue);border-color:rgba(26,58,92,.35)}
+  .btn-gold{--bg:linear-gradient(180deg,var(--gold-soft),var(--gold));--fg:#241c14}
+  .btn svg{width:18px;height:18px}
+  .hero-meta{
+    margin-top:1.4rem;display:flex;flex-wrap:wrap;gap:.5rem .9rem;
+    font-size:.92rem;color:rgba(255,255,255,.85);
+  }
+  .hero-meta span{display:inline-flex;align-items:center;gap:.4rem}
+  .hero-meta i{width:5px;height:5px;border-radius:50%;background:var(--gold-soft);display:inline-block}
+
+  /* ===== SECTION SHELL ===== */
+  section{padding:5rem 1.25rem;position:relative}
+  .wrap{max-width:1180px;margin:0 auto}
+  .eyebrow{
+    display:inline-block;font-weight:700;font-size:.82rem;letter-spacing:.18em;
+    color:var(--gold);text-transform:uppercase;margin-bottom:.6rem;
+  }
+  h2.section-title{font-size:clamp(1.8rem, 4vw, 2.8rem);color:var(--blue-deep);margin-bottom:.6rem}
+  .section-lede{font-size:1.1rem;color:var(--ink-soft);max-width:60ch;margin:0 0 2.5rem}
+
+  /* ===== SPECS TILES ===== */
+  .specs-section{background:linear-gradient(180deg, var(--stone-0), var(--stone-1))}
+  .specs{
+    display:grid;gap:.9rem;
+    grid-template-columns:repeat(2,1fr);
+  }
+  @media (min-width:720px){ .specs{grid-template-columns:repeat(3,1fr)} }
+  @media (min-width:1040px){ .specs{grid-template-columns:repeat(6,1fr)} }
+  .spec{
+    background:#fff;border:1px solid var(--stone-2);
+    border-radius:var(--radius);padding:1.25rem 1rem;text-align:center;
+    box-shadow:var(--shadow);
+    transition:transform .2s ease;
+  }
+  .spec:hover{transform:translateY(-3px)}
+  .spec-num{font-family:'Frank Ruhl Libre',serif;font-size:2.2rem;font-weight:900;color:var(--blue-deep);line-height:1}
+  .spec-unit{font-size:.95rem;color:var(--gold);font-weight:700;letter-spacing:.04em}
+  .spec-label{font-size:.92rem;color:var(--ink-soft);margin-top:.4rem}
+
+  /* ===== STORY / TWO-COL ===== */
+  .story{display:grid;gap:2rem;align-items:center}
+  @media (min-width:880px){ .story{grid-template-columns:1.05fr .95fr;gap:3rem} }
+  .story-media{
+    border-radius:calc(var(--radius) + 6px);overflow:hidden;
+    box-shadow:var(--shadow);
+    aspect-ratio: 4 / 5;
+    background:var(--stone-2);
+  }
+  .story-media img{width:100%;height:100%;object-fit:cover}
+  .story-copy p{font-size:1.07rem;color:var(--ink-soft);margin:0 0 1rem}
+  .story-copy strong{color:var(--ink)}
+
+  /* ===== GALLERY ===== */
+  .gallery-section{background:var(--stone-1)}
+  .gallery{
+    display:grid;gap:.7rem;
+    grid-template-columns:repeat(2,1fr);
+  }
+  @media (min-width:720px){ .gallery{grid-template-columns:repeat(3,1fr);gap:.9rem} }
+  @media (min-width:1040px){ .gallery{grid-template-columns:repeat(4,1fr)} }
+  .gallery figure{margin:0;border-radius:14px;overflow:hidden;cursor:zoom-in;position:relative;background:var(--stone-2);box-shadow:0 10px 26px -14px rgba(20,12,4,.4)}
+  .gallery figure img{aspect-ratio:1/1;object-fit:cover;width:100%;height:100%;transition:transform .5s ease}
+  .gallery figure:hover img{transform:scale(1.05)}
+  .gallery .wide{grid-column:span 2}
+  .gallery .tall{grid-row:span 2}
+  .gallery .tall img{aspect-ratio:1/2}
+
+  /* ===== Lightbox ===== */
+  .lb{position:fixed;inset:0;background:rgba(10,15,22,.94);display:none;align-items:center;justify-content:center;z-index:120;padding:1rem}
+  .lb.open{display:flex}
+  .lb img{max-width:100%;max-height:90vh;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+  .lb-btn{position:absolute;top:1rem;background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3);width:44px;height:44px;border-radius:50%;font-size:1.4rem;cursor:pointer;display:flex;align-items:center;justify-content:center}
+  .lb-close{inset-inline-end:1rem}
+  .lb-prev{inset-inline-start:1rem;top:50%;transform:translateY(-50%)}
+  .lb-next{inset-inline-end:1rem;top:50%;transform:translateY(-50%)}
+
+  /* ===== FAMILIES / SAFED / EXPLORE ===== */
+  .families-section{background:var(--blue-deep);color:#fff;position:relative;overflow:hidden}
+  .families-section::before{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(900px 500px at 80% -10%, rgba(200,155,60,.25), transparent 60%),
+               radial-gradient(700px 500px at 0% 110%, rgba(59,99,144,.4), transparent 60%);
+    pointer-events:none;
+  }
+  .families-section h2{color:#fff}
+  .families-section .eyebrow{color:var(--gold-soft)}
+  .families-section .section-lede{color:rgba(255,255,255,.78)}
+  .feature-grid{display:grid;gap:1rem;grid-template-columns:1fr}
+  @media (min-width:720px){ .feature-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (min-width:1040px){ .feature-grid{grid-template-columns:repeat(3,1fr)} }
+  .feature{
+    background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);
+    border-radius:var(--radius);padding:1.5rem;
+    backdrop-filter:blur(8px);
+  }
+  .feature h3{font-size:1.25rem;margin-bottom:.5rem;color:var(--gold-soft)}
+  .feature p{margin:0;color:rgba(255,255,255,.8);font-size:1rem}
+  .feature .ico{font-size:1.8rem;margin-bottom:.7rem;display:block}
+
+  /* ===== SAFED ===== */
+  .safed-section{position:relative;overflow:hidden;background:linear-gradient(180deg, var(--stone-1), var(--stone-0))}
+  .safed-grid{display:grid;gap:1.2rem}
+  @media (min-width:720px){ .safed-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (min-width:1040px){ .safed-grid{grid-template-columns:repeat(3,1fr)} }
+  .safed-card{
+    background:#fff;border-radius:var(--radius);padding:1.6rem;
+    border:1px solid var(--stone-2);box-shadow:var(--shadow);
+  }
+  .safed-card h3{color:var(--blue-deep);font-size:1.25rem;margin-bottom:.4rem;display:flex;align-items:center;gap:.5rem}
+  .safed-card h3 .badge{
+    font-size:.7rem;background:var(--gold-soft);color:#241c14;
+    padding:.18rem .55rem;border-radius:99px;font-family:'Assistant',sans-serif;font-weight:700;letter-spacing:.04em;
+  }
+  .safed-card ul{margin:.6rem 0 0;padding:0;list-style:none}
+  .safed-card li{padding:.4rem 0;border-bottom:1px dashed var(--stone-2);color:var(--ink-soft);font-size:.97rem}
+  .safed-card li:last-child{border-bottom:none}
+  .safed-card li b{color:var(--ink);font-weight:600}
+  .safed-card li .approx{color:var(--gold);font-weight:700;font-size:.85rem}
+
+  /* ===== EXPERIENCES (visual cards) ===== */
+  .exp-section{background:linear-gradient(180deg, var(--stone-0), var(--stone-1))}
+  .exp-filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.8rem}
+  .exp-filter{
+    border:1px solid var(--stone-3);background:#fff;color:var(--ink-soft);
+    padding:.45rem .95rem;border-radius:99px;font-family:'Assistant',sans-serif;
+    font-size:.92rem;font-weight:600;cursor:pointer;transition:all .15s ease;
+  }
+  .exp-filter:hover{border-color:var(--blue);color:var(--blue)}
+  .exp-filter.active{background:var(--blue-deep);color:#fff;border-color:var(--blue-deep)}
+  .exp-grid{
+    display:grid;gap:1.1rem;
+    grid-template-columns:1fr;
+  }
+  @media (min-width:560px){ .exp-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (min-width:980px){ .exp-grid{grid-template-columns:repeat(3,1fr)} }
+  .exp-card{
+    position:relative;border-radius:var(--radius);overflow:hidden;
+    background:var(--blue-deep);min-height:340px;display:flex;
+    box-shadow:var(--shadow);
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .exp-card:hover{transform:translateY(-4px);box-shadow:0 26px 60px -22px rgba(20,12,4,.6)}
+  .exp-card.hide{display:none}
+  .exp-card img{
+    position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+    transition:transform .6s ease;
+  }
+  .exp-card:hover img{transform:scale(1.06)}
+  .exp-card::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(14,36,56,.05) 0%, rgba(14,36,56,.15) 35%, rgba(14,36,56,.78) 78%, rgba(14,36,56,.95) 100%);
+  }
+  .exp-body{position:relative;z-index:1;margin-top:auto;padding:1.2rem;color:#fff;width:100%}
+  .exp-chips{position:absolute;inset-block-start:.9rem;inset-inline-start:.9rem;z-index:1;display:flex;gap:.4rem;flex-wrap:wrap}
+  .exp-chip{
+    font-size:.72rem;font-weight:700;letter-spacing:.02em;
+    padding:.28rem .6rem;border-radius:99px;backdrop-filter:blur(8px);
+    background:rgba(14,36,56,.55);color:#fff;border:1px solid rgba(255,255,255,.25);
+  }
+  .exp-chip.dist{background:rgba(200,155,60,.92);color:#241c14;border-color:transparent}
+  .exp-card h3{font-size:1.25rem;color:#fff;margin-bottom:.35rem;text-shadow:0 2px 14px rgba(0,0,0,.4)}
+  .exp-card p{margin:0;font-size:.95rem;color:rgba(255,255,255,.88);line-height:1.5}
+  .exp-card .exp-fact{margin-top:.55rem;font-size:.85rem;color:var(--gold-soft);font-weight:600}
+  .exp-note{margin-top:1.6rem;font-size:.9rem;color:var(--ink-soft);font-style:italic}
+
+  /* ===== PRICING / INQUIRY ===== */
+  .pricing-section{
+    background:linear-gradient(135deg, var(--blue) 0%, var(--blue-deep) 100%);
+    color:#fff;position:relative;overflow:hidden;
+  }
+  .pricing-section::before{
+    content:"";position:absolute;inset:0;
+    background:url('../img/hi/balcony-mountain-view.webp') center/cover no-repeat;
+    opacity:.12;mix-blend-mode:luminosity;
+  }
+  .pricing-grid{display:grid;gap:2rem;align-items:center;position:relative}
+  @media (min-width:880px){ .pricing-grid{grid-template-columns:1fr 1fr;gap:3rem} }
+  .price-tag{font-family:'Frank Ruhl Libre',serif;font-size:clamp(2.6rem,7vw,4.4rem);font-weight:900;line-height:1;color:#fff}
+  .price-tag span{color:var(--gold-soft);font-size:.55em;display:inline-block;margin-inline-start:.4rem}
+  .price-from{display:inline-block;color:var(--gold-soft);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.85rem;margin-bottom:.5rem}
+  .pricing-section h2{color:#fff}
+  .pricing-section p{color:rgba(255,255,255,.82);font-size:1.08rem;max-width:45ch}
+  .inquiry-card{
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);
+    border-radius:24px;padding:2rem;backdrop-filter:blur(10px);
+  }
+  .inquiry-card h3{font-size:1.4rem;margin-bottom:1rem;color:#fff}
+  .inquiry-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+  .contact-line{display:flex;align-items:center;gap:.7rem;color:rgba(255,255,255,.95);font-size:1.08rem;margin:.7rem 0}
+  .contact-line strong{color:#fff;font-weight:700}
+  .contact-line .ico{
+    width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.12);
+    display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.25);
+  }
+
+  /* ===== FAQ ===== */
+  .faq-section{background:var(--stone-1)}
+  .faq{max-width:880px;margin:0 auto}
+  details.faq-item{
+    background:#fff;border:1px solid var(--stone-2);border-radius:14px;
+    padding:1.1rem 1.3rem;margin-bottom:.7rem;box-shadow:0 6px 18px -12px rgba(20,12,4,.3);
+  }
+  details summary{cursor:pointer;font-weight:700;color:var(--blue-deep);font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";font-size:1.4rem;color:var(--gold);transition:transform .2s ease}
+  details[open] summary::after{content:"−"}
+  details p{margin:.8rem 0 0;color:var(--ink-soft);font-size:1rem}
+
+  /* ===== MAP / FOOTER ===== */
+  .map-section{padding:0;background:#000}
+  .map-wrap{position:relative}
+  .map-wrap iframe{display:block;width:100%;height:420px;border:0;filter:saturate(1.05) contrast(1.02)}
+  .map-overlay{
+    position:absolute;inset-block-start:1rem;inset-inline-start:1rem;
+    background:rgba(255,255,255,.95);padding:1rem 1.2rem;border-radius:14px;
+    max-width:280px;box-shadow:var(--shadow);
+  }
+  .map-overlay h3{color:var(--blue-deep);font-size:1.1rem;margin-bottom:.3rem}
+  .map-overlay p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+  footer{background:var(--blue-deep);color:rgba(255,255,255,.75);padding:3rem 1.25rem 6rem;text-align:center;font-size:.95rem}
+  footer a{color:var(--gold-soft);text-decoration:none}
+  footer p{margin:.4rem 0}
+
+  /* ===== STICKY MOBILE CTA ===== */
+  .sticky-cta{
+    position:fixed;inset-inline:0;inset-block-end:0;z-index:60;
+    padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom));
+    background:linear-gradient(180deg, rgba(251,246,238,.0), rgba(251,246,238,.96) 30%);
+    display:flex;gap:.55rem;
+  }
+  .sticky-cta .btn{flex:1;justify-content:center;padding:.95rem 1rem;font-size:1rem}
+  @media (min-width:880px){ .sticky-cta{display:none} }
+
+  /* ===== UTIL ===== */
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .8s ease, transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<!-- ========== NAV ========== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="brand" aria-label="ROUX Safed">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>
+        <span class="brand-name">ROUX · Safed</span>
+        <span class="brand-sub">Stone villa · Meron view</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="#house">The House</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#safed">Safed & Around</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a href="../" class="lang" aria-label="עברית">עב</a>
+  </div>
+</nav>
+
+<!-- ========== HERO ========== -->
+<header class="hero">
+  <div class="hero-bg" role="img" aria-label="The view from the house — open toward Mount Meron and the tomb of Rashbi"></div>
+  <div class="hero-inner">
+    <span class="hero-eyebrow"><span class="hero-dot"></span> Safed · HaPalmach St</span>
+    <h1>A stone villa in the heart of Safed, facing Meron.</h1>
+    <p class="lede">450 sqm · 12 rooms · 5 balconies around an open-sky Khan courtyard · 4 entrances · a panorama toward Mount Meron and the tomb of Rashbi.</p>
+    <div class="hero-cta">
+      <a class="btn btn-wa" href="https://wa.me/972544484285?text=Hi%20Sarit%2C%20we%27d%20love%20to%20hear%20more%20about%20the%20villa%20in%20Safed" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163A11.867 11.867 0 010 11.5C0 5.15 5.15 0 11.5 0 17.85 0 23 5.15 23 11.5S17.85 23 11.5 23a11.87 11.87 0 01-5.67-1.444L0 24l.057-.001zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.881.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.881-.001 2.225.651 3.891 1.746 5.634L2.94 18.16l1.714-.531zM17 14.5c-.05-.3-.18-.5-.5-.7-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.15-.7.15-.2.3-.8 1-1 1.2-.2.2-.4.3-.7.1-.3-.15-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6.13-.13.3-.35.4-.5.15-.2.2-.3.3-.5.1-.2.05-.4 0-.5-.05-.15-.7-1.6-.9-2.2-.2-.5-.45-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 .95-1 2.4 0 1.45 1.05 2.8 1.2 3 .15.2 2.05 3.2 5 4.45 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.15-1.2z"/></svg>
+        WhatsApp Sarit
+      </a>
+      <a class="btn btn-call" href="tel:+972544484285">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.05-.24c1.12.45 2.32.69 3.54.69a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.22.24 2.42.69 3.54a1 1 0 01-.24 1.05l-2.33 2.2z"/></svg>
+        054-448-4285
+      </a>
+    </div>
+    <div class="hero-meta">
+      <span><i></i> From 4,000₪ / weekend</span>
+      <span><i></i> Fits 3+ families</span>
+      <span><i></i> In the heart of the Old City</span>
+    </div>
+  </div>
+</header>
+
+<!-- ========== SPECS ========== -->
+<section class="specs-section" id="house">
+  <div class="wrap">
+    <span class="eyebrow">The House</span>
+    <h2 class="section-title">An ancient stone house, on a grand scale.</h2>
+    <p class="section-lede">A warm, exceptionally large local home — built over generations from original Safed stone and redesigned in a boho-chic style with wood furniture, natural textures, and modern bathrooms.</p>
+    <div class="specs">
+      <div class="spec"><div class="spec-num">450</div><div class="spec-unit">sqm</div><div class="spec-label">Total area</div></div>
+      <div class="spec"><div class="spec-num">12</div><div class="spec-unit">rooms</div><div class="spec-label">Room for a big group</div></div>
+      <div class="spec"><div class="spec-num">5</div><div class="spec-unit">balconies</div><div class="spec-label">For Shabbat, hosting, fresh air</div></div>
+      <div class="spec"><div class="spec-num">4</div><div class="spec-unit">entrances</div><div class="spec-label">Privacy for each family</div></div>
+      <div class="spec"><div class="spec-num">ח</div><div class="spec-unit">Khan layout</div><div class="spec-label">Open-sky courtyard at its heart</div></div>
+      <div class="spec"><div class="spec-num">∞</div><div class="spec-unit">quiet</div><div class="spec-label">Heart of Safed, steps from the center</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAMILIES ========== -->
+<section class="families-section reveal">
+  <div class="wrap">
+    <span class="eyebrow">For big families, groups & celebrations</span>
+    <h2 class="section-title">One house that holds everyone.</h2>
+    <p class="section-lede">It's hard to find a house this size in Safed — with room for grandparents, parents, and all the grandchildren, without giving up privacy. The house is built in the shape of a Khan (like the Hebrew letter ח): four separate entrances and five balconies wrap around an open-sky courtyard at its center.</p>
+    <div class="feature-grid">
+      <div class="feature">
+        <span class="ico">🏡</span>
+        <h3>4 separate entrances</h3>
+        <p>Each family in its own entrance — quiet at night, flexibility on Shabbat, and private space for everyone.</p>
+      </div>
+      <div class="feature">
+        <span class="ico">🌿</span>
+        <h3>5 balconies around the courtyard</h3>
+        <p>The five balconies wrap the open-sky courtyard at the heart of the Khan — morning coffee, evening wine under a rattan lantern, and a shared sunset facing the mountains.</p>
+      </div>
+      <div class="feature">
+        <span class="ico">⛰️</span>
+        <h3>Open-sky Khan courtyard</h3>
+        <p>At the center of the house (shaped like the letter ח) is a courtyard open to the sky, and from the balconies you see Meron and the tomb of Rabbi Shimon Bar Yochai. A place of prayer, of Lag BaOmer, of sunrises.</p>
+      </div>
+      <div class="feature">
+        <span class="ico">🕯️</span>
+        <h3>Shabbat & big gatherings</h3>
+        <p>The living room and open courtyard easily host long Shabbat tables, Seders, brit ceremonies, and bar/bat mitzvahs.</p>
+      </div>
+      <div class="feature">
+        <span class="ico">🛁</span>
+        <h3>Boho-chic atmosphere</h3>
+        <p>Exposed stone walls, warm wood floors, textured furnishings, modern showers, and a designed jacuzzi set in a garden.</p>
+      </div>
+      <div class="feature">
+        <span class="ico">🚶</span>
+        <h3>In the heart of it all</h3>
+        <p>The Ari synagogue, Jerusalem Street, the Artists' Quarter and the ancient cemetery — minutes on foot. The house is in the heart of Safed, not on its edges.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== STORY 2-COL ========== -->
+<section>
+  <div class="wrap story reveal">
+    <div class="story-media">
+      <img src="../img/hi/bedroom-willow.jpg" alt="A soft bedroom with willow wallpaper, a copper wall lamp and warm wood furniture" loading="lazy">
+    </div>
+    <div class="story-copy">
+      <span class="eyebrow">The experience</span>
+      <h2 class="section-title">The Safed you've dreamed of.</h2>
+      <p>The house is more than a view and square meters. It's a <strong>feeling</strong> — of warm stone underfoot, of high windows opening to the mountains, of wood and plaster and rattan lanterns, of a kitchen where you can really cook for the whole crew.</p>
+      <p>In the morning you step out of one of the entrances onto HaPalmach Street, walk two streets to the Ari synagogue, sip coffee at a little café on Jerusalem Street, and in the evening return to the balcony facing Meron — to watch the mountains turn orange as a distant prayer rises on the air.</p>
+      <p>This isn't a zimmer. It's <strong>a home in the heart of Safed</strong>.</p>
+      <a class="btn btn-gold" href="https://wa.me/972544484285" target="_blank" rel="noopener">Check weekend availability →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== GALLERY ========== -->
+<section class="gallery-section" id="gallery">
+  <div class="wrap">
+    <span class="eyebrow">The gallery</span>
+    <h2 class="section-title">Take a look inside.</h2>
+    <p class="section-lede">Bedrooms, kitchens, balconies, a garden jacuzzi — and above all, the view toward Meron. Tap any photo to enlarge.</p>
+    <div class="gallery" id="grid">
+      <figure class="wide tall"><img src="../img/hi/balcony-mountain-view.webp" alt="A balcony with a daytime view over the Galilee"></figure>
+      <figure><img src="../img/hi/spa-bath.jpg" alt="A designed jacuzzi inside an interior garden"></figure>
+      <figure><img src="../img/hi/bedroom-willow.jpg" alt="A boho bedroom with willow wallpaper"></figure>
+      <figure><img src="../img/hi/kitchen.webp" alt="A large kitchen with a wood ceiling and chandelier"></figure>
+      <figure><img src="../img/hi/terrace-night.jpg" alt="A terrace at night with a large rattan lantern and hammock"></figure>
+      <figure><img src="../img/hi/hallway-arches.jpg" alt="A hallway with stone arches and a warm yellow wall"></figure>
+      <figure><img src="../img/hi/entryway-stone-arch.jpg" alt="An entry with a stone arch and a glass table"></figure>
+      <figure><img src="../img/hi/terrace-hammock-day.jpg" alt="A daytime terrace with a hammock and table"></figure>
+      <figure><img src="../img/hi/living-bedroom-loft.webp" alt="A lounge corner with a round rug and wood"></figure>
+      <figure><img src="../img/hi/bedroom-nook.jpg" alt="A work nook with shutters and willow wallpaper"></figure>
+      <figure><img src="../img/hi/bathroom-1.jpg" alt="A spacious bathroom with a red door"></figure>
+      <figure><img src="../img/hi/kitchen-detail.jpg" alt="A kitchen corner with bread baskets and stone walls"></figure>
+      <figure><img src="../img/hi/view-day-rooftop.webp" alt="A daytime view from the balcony toward the mountains"></figure>
+      <figure><img src="../img/hi/exterior-stone-house.png" alt="The facade of the Safed stone house"></figure>
+      <figure><img src="../img/hi/interior-01.avif" alt="Inside the house"></figure>
+      <figure><img src="../img/hi/interior-02.avif" alt="Inside the house"></figure>
+      <figure><img src="../img/hi/interior-03.avif" alt="Inside the house"></figure>
+      <figure><img src="../img/hi/interior-04.avif" alt="Inside the house"></figure>
+      <figure><img src="../img/hi/interior-05.avif" alt="Inside the house"></figure>
+      <figure><img src="../img/hi/interior-06.avif" alt="Inside the house"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SAFED & EXPLORE ========== -->
+<section class="safed-section" id="safed">
+  <div class="wrap">
+    <span class="eyebrow">Around the house</span>
+    <h2 class="section-title">Safed, the Galilee & Meron — within a walk or a short drive.</h2>
+    <p class="section-lede">Safed is one of Judaism's four holy cities, the world center of Kabbalah, at roughly 900 m elevation with crisp mountain air. All around — the Upper Galilee. Minutes from the house.</p>
+
+    <div class="safed-grid">
+      <div class="safed-card">
+        <h3>Holy & historic <span class="badge">in the Old City</span></h3>
+        <ul>
+          <li><b>The Ari Ashkenazi & Ari Sephardic synagogues</b></li>
+          <li><b>The Abuhav Synagogue</b> — and its famous Torah scroll</li>
+          <li><b>The Yosef Caro Synagogue</b> — author of the Shulchan Aruch</li>
+          <li><b>The Old Cemetery</b> — the Arizal, Yosef Caro, Shlomo Alkabetz</li>
+          <li><b>The Citadel (Metzuda)</b> — a panoramic lookout from the highest point</li>
+        </ul>
+      </div>
+      <div class="safed-card">
+        <h3>Old City charm</h3>
+        <ul>
+          <li><b>The Artists' Quarter</b> — galleries, Tzfat candles & Judaica</li>
+          <li><b>Jerusalem Street (the Midrachov)</b> — cafés, boutiques, galleries</li>
+          <li><b>Bella</b> — a legendary bakery <span class="approx">(to confirm)</span></li>
+          <li><b>HaMeiri Dairy</b> — the original Tzfat cheese</li>
+          <li>Evenings of klezmer and lantern-light on stone steps</li>
+        </ul>
+      </div>
+      <div class="safed-card">
+        <h3>Short drives <span class="badge">from the house</span></h3>
+        <ul>
+          <li><b>Meron & the tomb of Rashbi</b> <span class="approx">~20 min</span></li>
+          <li><b>Rosh Pina</b> — a picturesque village <span class="approx">~15 min</span></li>
+          <li><b>Sea of Galilee & Tiberias</b> <span class="approx">~30–40 min</span></li>
+          <li><b>Hula Valley</b> — bird migration <span class="approx">~30 min</span></li>
+          <li><b>Mount Hermon</b> — winter site <span class="approx">~1–1.5 hr</span></li>
+          <li><b>Galilee wineries & the Bar'am synagogue</b></li>
+        </ul>
+      </div>
+      <div class="safed-card">
+        <h3>Nature & trails</h3>
+        <ul>
+          <li><b>Birya Forest & Fortress</b> — walking trails</li>
+          <li><b>Nahal Amud</b> — one of the Galilee's most beautiful</li>
+          <li><b>Mount Arbel</b> — a lookout over the Sea of Galilee</li>
+          <li><b>Cycling routes</b> in the Meron hills</li>
+        </ul>
+      </div>
+      <div class="safed-card">
+        <h3>Festivals at their peak</h3>
+        <ul>
+          <li><b>Lag BaOmer at Meron</b> — set out on foot from here</li>
+          <li><b>The Klezmer Festival</b> in summer — the whole city in music</li>
+          <li><b>Shabbat in Safed</b> — melodies, lights, quiet</li>
+          <li>Cool mountain summers, crisp winters, sometimes snow</li>
+        </ul>
+      </div>
+      <div class="safed-card">
+        <h3>Shabbat-ready</h3>
+        <ul>
+          <li><b>Walking distance</b> from synagogues and the Old City center</li>
+          <li>A large kitchen for hosting the whole crew for Shabbat</li>
+          <li>Eruv area — <span class="approx">confirm with Sarit</span></li>
+          <li>Hot plate / urn / Shabbat timer — <span class="approx">confirm with Sarit</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EXPERIENCES (visual cards) ========== -->
+<section class="exp-section" id="experiences">
+  <div class="wrap">
+    <span class="eyebrow">Within walking distance</span>
+    <h2 class="section-title">Experiences in &amp; around Safed.</h2>
+    <p class="section-lede">Most of what makes Safed magical is right outside the door — blue alleyways, artists' studios, 500-year-old synagogues, springs and trails. Here's where you'll head from the house.</p>
+
+    <div class="exp-filters" id="expFilters">
+      <button class="exp-filter active" data-filter="all">All</button>
+      <button class="exp-filter" data-filter="spiritual">Spiritual</button>
+      <button class="exp-filter" data-filter="art">Art</button>
+      <button class="exp-filter" data-filter="heritage">Heritage</button>
+      <button class="exp-filter" data-filter="nature">Nature</button>
+      <button class="exp-filter" data-filter="food">Food</button>
+      <button class="exp-filter" data-filter="festival">Festival</button>
+    </div>
+
+    <div class="exp-grid" id="expGrid">
+
+      <article class="exp-card" data-cat="art">
+        <img loading="lazy" src="../img/exp/artists-quarter.jpg" alt="An alley and blue door in the Artists' Quarter of Safed">
+        <div class="exp-chips"><span class="exp-chip dist">On foot</span><span class="exp-chip">Art</span></div>
+        <div class="exp-body">
+          <h3>The Artists' Quarter</h3>
+          <p>16th-century stone lanes washed in "Tzfat blue," where doorway after doorway opens onto a working gallery, a micrography studio or a Judaica workshop.</p>
+          <div class="exp-fact">Minutes from the front door</div>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="spiritual">
+        <img loading="lazy" src="../img/exp/synagogues.jpg" alt="The blue interior of the Abuhav Synagogue in Safed">
+        <div class="exp-chips"><span class="exp-chip dist">On foot</span><span class="exp-chip">Spiritual</span></div>
+        <div class="exp-body">
+          <h3>The ancient synagogues</h3>
+          <p>The Ari Ashkenazi, Abuhav and Yosef Caro — blue, candle-lit synagogues where 16th-century Kabbalists prayed. Abuhav holds the oldest Torah scroll in the city.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="spiritual">
+        <img loading="lazy" src="../img/exp/cemetery-mikveh.jpg" alt="The old cemetery of Safed on the hillside">
+        <div class="exp-chips"><span class="exp-chip dist">On foot</span><span class="exp-chip">Spiritual</span></div>
+        <div class="exp-body">
+          <h3>Old Cemetery & the Ari's mikveh</h3>
+          <p>A hillside of glowing blue tombstones where the founders of Kabbalah lie — the Ari, Yosef Caro and Shlomo Alkabetz (who wrote "Lecha Dodi") — beside the Ari's ice-cold spring-fed mikveh.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="heritage">
+        <img loading="lazy" src="../img/exp/citadel.jpg" alt="Crusader ruins in the Metzuda lookout park, Safed">
+        <div class="exp-chips"><span class="exp-chip dist">On foot</span><span class="exp-chip">Heritage</span></div>
+        <div class="exp-body">
+          <h3>The Citadel lookout (Metzuda)</h3>
+          <p>Safed's highest point (~834 m), with a 360° panorama to Meron, the Sea of Galilee and, on clear days, Mount Hermon — among the ruins of one of the largest Crusader fortresses in the East.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="heritage">
+        <img loading="lazy" src="../img/exp/jerusalem-street.jpg" alt="Jerusalem Street pedestrian mall in Safed">
+        <div class="exp-chips"><span class="exp-chip dist">On foot</span><span class="exp-chip">Heritage</span></div>
+        <div class="exp-body">
+          <h3>Jerusalem Street (the Midrachov)</h3>
+          <p>Safed's beating heart — cafés, falafel stands, spice shops and galleries, with terraces that look out over the Old City tumbling down the hillside.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="food">
+        <img loading="lazy" src="../img/exp/hameiri-cheese.jpg" alt="Straw baskets used to make Tzfat cheese at HaMeiri Dairy">
+        <div class="exp-chips"><span class="exp-chip dist">On foot</span><span class="exp-chip">Food</span></div>
+        <div class="exp-body">
+          <h3>HaMeiri Dairy & Tzfat cheese</h3>
+          <p>A sheep's-milk cheese pressed in straw baskets exactly as it's been made here since 1840 — the oldest artisan dairy in Israel, a short stroll down the alleys.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="spiritual">
+        <img loading="lazy" src="../img/exp/kabbalah.jpg" alt="The Ari Ashkenazi Synagogue in Safed">
+        <div class="exp-chips"><span class="exp-chip dist">On foot</span><span class="exp-chip">Spiritual</span></div>
+        <div class="exp-body">
+          <h3>Kabbalah & Jewish mysticism</h3>
+          <p>Safed is the world center of Kabbalah; "Lecha Dodi" was composed here, and here the Ari walked into the fields to greet the Sabbath. Mystical tours set out from the Old City alleys.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="art">
+        <img loading="lazy" src="../img/exp/ceramics-art.jpg" alt="A hand-designed gallery door in the Artists' Quarter">
+        <div class="exp-chips"><span class="exp-chip dist">On foot</span><span class="exp-chip">Art</span></div>
+        <div class="exp-body">
+          <h3>Art & Judaica studios</h3>
+          <p>Safed is the cradle of Hebrew micrography. Among the blue doors you'll find potters, silversmiths and artists who hand you the piece straight from the wheel.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="art">
+        <img loading="lazy" src="../img/exp/general-exhibition.jpg" alt="The General Exhibition in a former mosque in Safed">
+        <div class="exp-chips"><span class="exp-chip dist">On foot</span><span class="exp-chip">Art</span></div>
+        <div class="exp-body">
+          <h3>The General Exhibition & Red Khan</h3>
+          <p>A cooperative gallery of ~50 artists inside a former Ottoman mosque, and a few steps away — the Red Khan, a 1276 Mamluk caravanserai that's now a concert hall.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="festival">
+        <img loading="lazy" src="../img/exp/klezmer.jpg" alt="A performance at the Klezmer Festival in Safed's alleys at night">
+        <div class="exp-chips"><span class="exp-chip dist">On foot</span><span class="exp-chip">Festival</span></div>
+        <div class="exp-body">
+          <h3>The Klezmer Festival</h3>
+          <p>Every August since 1988, the stone alleys right outside the house turn into open-air stages — the world's first and largest klezmer festival, and admission is free.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="spiritual">
+        <img loading="lazy" src="../img/exp/meron-rashbi.jpg" alt="Prayer at the tomb of Rashbi in Meron">
+        <div class="exp-chips"><span class="exp-chip dist">~20 min drive</span><span class="exp-chip">Spiritual</span></div>
+        <div class="exp-body">
+          <h3>Meron & the tomb of Rashbi</h3>
+          <p>The second-most-visited Jewish pilgrimage site in the world. On Lag BaOmer hundreds of thousands gather for prayer, song and bonfires — and the house's balconies face right toward it.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="nature">
+        <img loading="lazy" src="../img/exp/birya-forest.jpg" alt="Birya Fortress and Birya Forest">
+        <div class="exp-chips"><span class="exp-chip dist">~10 min drive</span><span class="exp-chip">Nature</span></div>
+        <div class="exp-body">
+          <h3>Birya Forest & Fortress</h3>
+          <p>The largest planted forest in the Galilee, with springs, shaded promenades and lookouts — and at its heart a Palmach-era stone fortress at the center of the "Birya Affair."</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="nature">
+        <img loading="lazy" src="../img/exp/nahal-amud.jpg" alt="The rock pillar in Nahal Amud nature reserve">
+        <div class="exp-chips"><span class="exp-chip dist">~15 min drive</span><span class="exp-chip">Nature</span></div>
+        <div class="exp-body">
+          <h3>Nahal Amud nature reserve</h3>
+          <p>A spring-fed canyon of moss-draped cliffs, cool wading pools and a soaring rock pillar that gives the stream its name — one of the Galilee's most beautiful walks.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="heritage">
+        <img loading="lazy" src="../img/exp/rosh-pina.jpg" alt="A cobblestone lane in old Rosh Pina">
+        <div class="exp-chips"><span class="exp-chip dist">~15 min drive</span><span class="exp-chip">Heritage</span></div>
+        <div class="exp-body">
+          <h3>Old Rosh Pina</h3>
+          <p>Cobblestone lanes of the 1882 colony under Baron Rothschild's patronage, restored into an open-air museum of galleries, cafés and craft studios against the Galilee hills.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="nature">
+        <img loading="lazy" src="../img/exp/ein-zeitim.jpg" alt="The ancient Nabratein synagogue ruins in Birya Forest">
+        <div class="exp-chips"><span class="exp-chip dist">~15 min drive</span><span class="exp-chip">Nature</span></div>
+        <div class="exp-body">
+          <h3>Ein Zeitim & the Nabratein synagogue</h3>
+          <p>Among cool pines, cold springs bubble out of white chalk beside the ruins of a 1,500-year-old synagogue — a lovely picnic spot for big families.</p>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="exp-note">And more, within walking distance: <b>Tzfat Candle Factory</b> (hand-dipped beeswax candles & wax sculptures) · <b>Sheva Chaya Glassblowing</b> (live glassblowing demos) · <b>Old Tzfat Winery</b> (a boutique winery in a 500-year-old stone cellar) · <b>Safed Puzzle Room</b> (an escape room in a 700-year-old building, scaling up to 40 players). Distances are approximate — we're happy to recommend and plan full days around the area.</p>
+  </div>
+</section>
+
+<!-- ========== PRICING / INQUIRY ========== -->
+<section class="pricing-section" id="pricing">
+  <div class="wrap pricing-grid">
+    <div>
+      <span class="eyebrow" style="color:var(--gold-soft)">Pricing</span>
+      <h2 class="section-title">One weekend — and you'll already want to come back.</h2>
+      <span class="price-from">From</span>
+      <div class="price-tag">4,000₪ <span>/ weekend</span></div>
+      <p>The rate varies by season, number of guests and number of nights. We reply within hours — sometimes within minutes. Send a WhatsApp message or call Sarit.</p>
+    </div>
+    <div class="inquiry-card">
+      <h3>Reach out to Sarit</h3>
+      <div class="contact-line">
+        <span class="ico">📞</span>
+        <span><strong>054-448-4285</strong> · Sarit</span>
+      </div>
+      <div class="contact-line">
+        <span class="ico">📍</span>
+        <span>HaPalmach St, Safed</span>
+      </div>
+      <div class="contact-line">
+        <span class="ico">💬</span>
+        <span>WhatsApp — reply within hours</span>
+      </div>
+      <div class="inquiry-row">
+        <a class="btn btn-wa" href="https://wa.me/972544484285?text=Hi%20Sarit%2C%20we%27d%20love%20to%20hear%20more%20about%20the%20villa%20in%20Safed" target="_blank" rel="noopener">Inquire on WhatsApp</a>
+        <a class="btn btn-call" href="tel:+972544484285" style="background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.4)">Call now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section class="faq-section" id="faq">
+  <div class="wrap">
+    <span class="eyebrow">FAQ</span>
+    <h2 class="section-title">Good to know before you book.</h2>
+    <p class="section-lede">Final details are arranged directly with Sarit — here are the essentials.</p>
+    <div class="faq">
+      <details class="faq-item"><summary>How many guests does the house host?</summary><p>The house is built for large groups and several families together — exact capacity is arranged with Sarit based on your party.</p></details>
+      <details class="faq-item"><summary>Is the kitchen kosher?</summary><p>Kashrut details and Shabbat amenities — hot plate, urn, timers, eruv — are arranged with Sarit before booking.</p></details>
+      <details class="faq-item"><summary>Where do we park? Is there parking?</summary><p>In Safed's Old City, parking is along the nearby streets. Up-to-date details — with Sarit.</p></details>
+      <details class="faq-item"><summary>Check-in / check-out?</summary><p>Arrival and departure times are relatively flexible. Confirmed with Sarit at booking.</p></details>
+      <details class="faq-item"><summary>Can we hold events? Bar/bat mitzvah? A brit?</summary><p>Absolutely — the house is built exactly for big celebrations. Long Shabbat tables, an open courtyard for hosting, a large kitchen.</p></details>
+      <details class="faq-item"><summary>How is payment handled? A deposit?</summary><p>Payment, deposit and cancellation policy are arranged personally with Sarit — we don't process payment online.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ========== MAP ========== -->
+<section class="map-section" id="map" aria-label="Map">
+  <div class="map-wrap">
+    <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+      src="https://www.google.com/maps?q=HaPalmach+Street+Safed&output=embed"></iframe>
+    <div class="map-overlay">
+      <h3>HaPalmach St, Safed</h3>
+      <p>In the heart of the Old City — steps from the historic synagogues and Jerusalem Street.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+  <p><strong>ROUX · Safed</strong></p>
+  <p>HaPalmach St, Safed · Sarit · <a href="tel:+972544484285">054-448-4285</a> · <a href="https://wa.me/972544484285" target="_blank" rel="noopener">WhatsApp</a></p>
+  <details style="max-width:760px;margin:1.6rem auto 0;text-align:start;font-size:.78rem;opacity:.6">
+    <summary style="cursor:pointer;text-align:center;opacity:.8">Area image credits (Wikimedia Commons)</summary>
+    <p style="margin-top:.7rem;line-height:1.7">Area photos in the "Experiences" section courtesy of Wikimedia Commons contributors, under CC licenses: Artists' Quarter — GMM (CC BY 3.0) · synagogues — Roy Lindman (CC BY-SA 3.0) · cemetery — Farouk (CC BY-SA 4.0) · Citadel — Almog (public domain) · Jerusalem St — Rakoon (CC0) · HaMeiri Dairy — David Gulyaev Hakohen (CC BY-SA 4.0) · Ari Ashkenazi — Berm2b3a (CC BY-SA 4.0) · gallery door & General Exhibition — PikiWiki Israel (CC BY 2.5) · klezmer — TheStriker (CC BY-SA 4.0) · Meron — Davidbena (CC BY-SA 4.0) · Birya — Iscander (CC BY-SA 3.0) · Nahal Amud — Matan2119 (CC BY-SA 3.0) · Rosh Pina — PikiWiki Israel (CC BY 2.5) · Nabratein — Bukvoed (public domain).</p>
+  </details>
+  <p style="margin-top:1.4rem;font-size:.85rem;opacity:.65">© <span id="yr"></span> All rights reserved.</p>
+</footer>
+
+<!-- ========== STICKY MOBILE CTA ========== -->
+<div class="sticky-cta">
+  <a class="btn btn-wa" href="https://wa.me/972544484285" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M.057 24l1.687-6.163A11.867 11.867 0 010 11.5C0 5.15 5.15 0 11.5 0 17.85 0 23 5.15 23 11.5S17.85 23 11.5 23a11.87 11.87 0 01-5.67-1.444L0 24l.057-.001z"/></svg>
+    WhatsApp
+  </a>
+  <a class="btn btn-call" href="tel:+972544484285" style="background:var(--blue);color:#fff;border-color:transparent">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.05-.24c1.12.45 2.32.69 3.54.69a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.22.24 2.42.69 3.54a1 1 0 01-.24 1.05l-2.33 2.2z"/></svg>
+    Call
+  </a>
+</div>
+
+<!-- ========== LIGHTBOX ========== -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged view">
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+  <img id="lbImg" src="" alt="">
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next">›</button>
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close">×</button>
+</div>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // reveal on scroll
+  const io = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // experiences filter
+  (function(){
+    const filters = document.getElementById('expFilters');
+    if(!filters) return;
+    const cards = Array.from(document.querySelectorAll('#expGrid .exp-card'));
+    filters.addEventListener('click', e=>{
+      const btn = e.target.closest('.exp-filter');
+      if(!btn) return;
+      filters.querySelectorAll('.exp-filter').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      cards.forEach(c=>{ c.classList.toggle('hide', f!=='all' && c.dataset.cat!==f); });
+    });
+  })();
+
+  // lightbox
+  const lb = document.getElementById('lb');
+  const lbImg = document.getElementById('lbImg');
+  const figs = Array.from(document.querySelectorAll('#grid figure img'));
+  let idx = 0;
+  function open(i){ idx=(i+figs.length)%figs.length; lbImg.src = figs[idx].src; lbImg.alt = figs[idx].alt; lb.classList.add('open'); document.body.style.overflow='hidden'; }
+  function close(){ lb.classList.remove('open'); document.body.style.overflow=''; }
+  figs.forEach((img,i)=>img.parentElement.addEventListener('click',()=>open(i)));
+  document.getElementById('lbPrev').onclick = ()=>open(idx-1);
+  document.getElementById('lbNext').onclick = ()=>open(idx+1);
+  document.getElementById('lbClose').onclick = close;
+  lb.addEventListener('click', e=>{ if(e.target===lb) close(); });
+  document.addEventListener('keydown', e=>{
+    if(!lb.classList.contains('open')) return;
+    if(e.key==='Escape') close();
+    if(e.key==='ArrowLeft') open(idx-1);   // LTR: left = prev
+    if(e.key==='ArrowRight') open(idx+1);  // LTR: right = next
+  });
+</script>
+
+<!-- JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LodgingBusiness",
+  "name":"ROUX Safed Villa",
+  "image":"https://wattsonworks.github.io/roux/img/hi/hero-meron-view.png",
+  "telephone":"+972544484285",
+  "priceRange":"₪₪₪",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"HaPalmach St",
+    "addressLocality":"Safed",
+    "addressCountry":"IL"
+  },
+  "numberOfRooms":12,
+  "amenityFeature":[
+    {"@type":"LocationFeatureSpecification","name":"Open-sky Khan courtyard with Meron view","value":true},
+    {"@type":"LocationFeatureSpecification","name":"4 separate entrances","value":true},
+    {"@type":"LocationFeatureSpecification","name":"5 balconies","value":true}
+  ],
+  "makesOffer":{
+    "@type":"Offer",
+    "priceCurrency":"ILS",
+    "price":"4000",
+    "description":"From 4,000₪ per weekend"
+  }
+}
+</script>
+
+</body>
+</html>
