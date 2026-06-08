@@ -256,6 +256,52 @@
   .safed-card li b{color:var(--ink);font-weight:600}
   .safed-card li .approx{color:var(--gold);font-weight:700;font-size:.85rem}
 
+  /* ===== EXPERIENCES (visual cards) ===== */
+  .exp-section{background:linear-gradient(180deg, var(--stone-0), var(--stone-1))}
+  .exp-filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.8rem}
+  .exp-filter{
+    border:1px solid var(--stone-3);background:#fff;color:var(--ink-soft);
+    padding:.45rem .95rem;border-radius:99px;font-family:'Assistant',sans-serif;
+    font-size:.92rem;font-weight:600;cursor:pointer;transition:all .15s ease;
+  }
+  .exp-filter:hover{border-color:var(--blue);color:var(--blue)}
+  .exp-filter.active{background:var(--blue-deep);color:#fff;border-color:var(--blue-deep)}
+  .exp-grid{
+    display:grid;gap:1.1rem;
+    grid-template-columns:1fr;
+  }
+  @media (min-width:560px){ .exp-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (min-width:980px){ .exp-grid{grid-template-columns:repeat(3,1fr)} }
+  .exp-card{
+    position:relative;border-radius:var(--radius);overflow:hidden;
+    background:var(--blue-deep);min-height:340px;display:flex;
+    box-shadow:var(--shadow);
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .exp-card:hover{transform:translateY(-4px);box-shadow:0 26px 60px -22px rgba(20,12,4,.6)}
+  .exp-card.hide{display:none}
+  .exp-card img{
+    position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+    transition:transform .6s ease;
+  }
+  .exp-card:hover img{transform:scale(1.06)}
+  .exp-card::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(14,36,56,.05) 0%, rgba(14,36,56,.15) 35%, rgba(14,36,56,.78) 78%, rgba(14,36,56,.95) 100%);
+  }
+  .exp-body{position:relative;z-index:1;margin-top:auto;padding:1.2rem;color:#fff;width:100%}
+  .exp-chips{position:absolute;inset-block-start:.9rem;inset-inline-start:.9rem;z-index:1;display:flex;gap:.4rem;flex-wrap:wrap}
+  .exp-chip{
+    font-size:.72rem;font-weight:700;letter-spacing:.02em;
+    padding:.28rem .6rem;border-radius:99px;backdrop-filter:blur(8px);
+    background:rgba(14,36,56,.55);color:#fff;border:1px solid rgba(255,255,255,.25);
+  }
+  .exp-chip.dist{background:rgba(200,155,60,.92);color:#241c14;border-color:transparent}
+  .exp-card h3{font-size:1.25rem;color:#fff;margin-bottom:.35rem;text-shadow:0 2px 14px rgba(0,0,0,.4)}
+  .exp-card p{margin:0;font-size:.95rem;color:rgba(255,255,255,.88);line-height:1.5}
+  .exp-card .exp-fact{margin-top:.55rem;font-size:.85rem;color:var(--gold-soft);font-weight:600}
+  .exp-note{margin-top:1.6rem;font-size:.9rem;color:var(--ink-soft);font-style:italic}
+
   /* ===== PRICING / INQUIRY ===== */
   .pricing-section{
     background:linear-gradient(135deg, var(--blue) 0%, var(--blue-deep) 100%);
@@ -346,6 +392,7 @@
       <a href="#house">הבית</a>
       <a href="#gallery">גלריה</a>
       <a href="#safed">צפת והסביבה</a>
+      <a href="#experiences">חוויות</a>
       <a href="#pricing">מחירים</a>
       <a href="#faq">שאלות</a>
     </div>
@@ -554,6 +601,167 @@
   </div>
 </section>
 
+<!-- ========== EXPERIENCES (visual cards) ========== -->
+<section class="exp-section" id="experiences">
+  <div class="wrap">
+    <span class="eyebrow">במרחק הליכה</span>
+    <h2 class="section-title">חוויות בצפת ובסביבה.</h2>
+    <p class="section-lede">רוב מה שעושה את צפת לקסומה נמצא ממש מעבר לפתח — סמטאות כחולות, סטודיואים של אמנים, בתי כנסת בני 500 שנה, מעיינות וטיולים. הנה לאן יוצאים מהבית.</p>
+
+    <div class="exp-filters" id="expFilters">
+      <button class="exp-filter active" data-filter="all">הכל</button>
+      <button class="exp-filter" data-filter="spiritual">קודש ורוח</button>
+      <button class="exp-filter" data-filter="art">אמנות</button>
+      <button class="exp-filter" data-filter="heritage">מורשת</button>
+      <button class="exp-filter" data-filter="nature">טבע</button>
+      <button class="exp-filter" data-filter="food">אוכל</button>
+      <button class="exp-filter" data-filter="festival">פסטיבל</button>
+    </div>
+
+    <div class="exp-grid" id="expGrid">
+
+      <article class="exp-card" data-cat="art">
+        <img loading="lazy" src="img/exp/artists-quarter.jpg" alt="סמטה ודלת כחולה ברובע האמנים של צפת">
+        <div class="exp-chips"><span class="exp-chip dist">מרחק הליכה</span><span class="exp-chip">אמנות</span></div>
+        <div class="exp-body">
+          <h3>הרובע האמנים</h3>
+          <p>סמטאות אבן מהמאה ה-16 צבועות ב"כחול צפת", ומאחורי כל דלת — גלריה פעילה, סטודיו למיקרוגרפיה או בית מלאכה ליודאיקה.</p>
+          <div class="exp-fact">דקות הליכה מפתח הבית</div>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="spiritual">
+        <img loading="lazy" src="img/exp/synagogues.jpg" alt="פנים בית הכנסת אבוהב הכחול בצפת">
+        <div class="exp-chips"><span class="exp-chip dist">מרחק הליכה</span><span class="exp-chip">קודש ורוח</span></div>
+        <div class="exp-body">
+          <h3>בתי הכנסת העתיקים</h3>
+          <p>האר"י האשכנזי, אבוהב ויוסף קארו — בתי כנסת כחולים ומוארי נרות שבהם התפללו מקובלי המאה ה-16. בבית אבוהב שמור ספר התורה העתיק בעיר.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="spiritual">
+        <img loading="lazy" src="img/exp/cemetery-mikveh.jpg" alt="בית העלמין העתיק של צפת על מדרון ההר">
+        <div class="exp-chips"><span class="exp-chip dist">מרחק הליכה</span><span class="exp-chip">קודש ורוח</span></div>
+        <div class="exp-body">
+          <h3>בית העלמין העתיק ומקווה האר"י</h3>
+          <p>מדרון של מצבות כחולות שבו טמונים אבות הקבלה — האר"י, יוסף קארו ושלמה אלקבץ מחבר "לכה דודי" — וצמוד אליו מקווה האר"י הקר כקרח, הניזון ממעיין.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="heritage">
+        <img loading="lazy" src="img/exp/citadel.jpg" alt="חורבות המצודה הצלבנית בגן המצודה צפת">
+        <div class="exp-chips"><span class="exp-chip dist">מרחק הליכה</span><span class="exp-chip">מורשת</span></div>
+        <div class="exp-body">
+          <h3>גן המצודה</h3>
+          <p>הנקודה הגבוהה בצפת (כ-834 מ׳), עם תצפית 360° אל מירון, הכנרת ובימים בהירים עד החרמון — בין חורבות אחת המצודות הצלבניות הגדולות במזרח.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="heritage">
+        <img loading="lazy" src="img/exp/jerusalem-street.jpg" alt="מדרחוב ירושלים בצפת">
+        <div class="exp-chips"><span class="exp-chip dist">מרחק הליכה</span><span class="exp-chip">מורשת</span></div>
+        <div class="exp-body">
+          <h3>מדרחוב ירושלים</h3>
+          <p>לב הפעימה של צפת — בתי קפה, דוכני פלאפל, חנויות תבלינים וגלריות, ומרפסות שמשקיפות אל העיר העתיקה הנגללת במורד ההר.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="food">
+        <img loading="lazy" src="img/exp/hameiri-cheese.jpg" alt="סלסילות קש לייצור גבינת צפת במחלבת המאירי">
+        <div class="exp-chips"><span class="exp-chip dist">מרחק הליכה</span><span class="exp-chip">אוכל</span></div>
+        <div class="exp-body">
+          <h3>מחלבת המאירי וגבינת צפת</h3>
+          <p>גבינת כבשים הנכבשת בסלסילות קש בדיוק כפי שנעשתה כאן מאז 1840 — המחלבה המלאכותית הוותיקה בישראל, טיול קצר במורד הסמטאות.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="spiritual">
+        <img loading="lazy" src="img/exp/kabbalah.jpg" alt="בית הכנסת האר״י האשכנזי בצפת">
+        <div class="exp-chips"><span class="exp-chip dist">מרחק הליכה</span><span class="exp-chip">קודש ורוח</span></div>
+        <div class="exp-body">
+          <h3>קבלה ומיסטיקה יהודית</h3>
+          <p>צפת היא מרכז הקבלה העולמי; כאן חוּבּר "לכה דודי", וכאן יצא האר"י לקבל את השבת בשדות. סיורי קבלה יוצאים מסמטאות העיר העתיקה.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="art">
+        <img loading="lazy" src="img/exp/ceramics-art.jpg" alt="דלת מעוצבת ביד בגלריה ברובע האמנים">
+        <div class="exp-chips"><span class="exp-chip dist">מרחק הליכה</span><span class="exp-chip">אמנות</span></div>
+        <div class="exp-body">
+          <h3>סטודיואים לאמנות ויודאיקה</h3>
+          <p>צפת היא ערש המיקרוגרפיה העברית. בין הדלתות הכחולות פזורים קדרים, צורפים ואמנים שמוסרים לכם את היצירה ישר מהיד.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="art">
+        <img loading="lazy" src="img/exp/general-exhibition.jpg" alt="התערוכה הכללית במסגד לשעבר בצפת">
+        <div class="exp-chips"><span class="exp-chip dist">מרחק הליכה</span><span class="exp-chip">אמנות</span></div>
+        <div class="exp-body">
+          <h3>התערוכה הכללית והח'אן האדום</h3>
+          <p>גלריה שיתופית של כ-50 אמנים בתוך מסגד עות'מאני לשעבר, וכמה צעדים משם — הח'אן האדום, פונדק ממלוכי מ-1276 שהפך לאולם מופעים.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="festival">
+        <img loading="lazy" src="img/exp/klezmer.jpg" alt="מופע בפסטיבל הכליזמרים בסמטאות צפת בלילה">
+        <div class="exp-chips"><span class="exp-chip dist">מרחק הליכה</span><span class="exp-chip">פסטיבל</span></div>
+        <div class="exp-body">
+          <h3>פסטיבל הכליזמרים</h3>
+          <p>כל אוגוסט, מאז 1988, סמטאות האבן ממש מחוץ לבית הופכות לבמות פתוחות — הפסטיבל הראשון והגדול בעולם לכליזמר, והכניסה חינם.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="spiritual">
+        <img loading="lazy" src="img/exp/meron-rashbi.jpg" alt="תפילה בציון הרשב״י במירון">
+        <div class="exp-chips"><span class="exp-chip dist">כ-20 דק׳ נסיעה</span><span class="exp-chip">קודש ורוח</span></div>
+        <div class="exp-body">
+          <h3>מירון וציון הרשב"י</h3>
+          <p>אתר העלייה לרגל השני בחשיבותו בעולם היהודי. בל"ג בעומר מאות אלפים עולים לכאן לתפילה, שירה ומדורות — והגג של הבית מביט הישר לכיוון.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="nature">
+        <img loading="lazy" src="img/exp/birya-forest.jpg" alt="מצודת ביריה ויער ביריה">
+        <div class="exp-chips"><span class="exp-chip dist">כ-10 דק׳ נסיעה</span><span class="exp-chip">טבע</span></div>
+        <div class="exp-body">
+          <h3>יער ומצודת ביריה</h3>
+          <p>היער הנטוע הגדול בגליל, עם מעיינות, טיילות מוצלות ותצפיות — ובמרכזו מצודת אבן מתקופת הפלמ"ח שעמדה במרכז "פרשת ביריה".</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="nature">
+        <img loading="lazy" src="img/exp/nahal-amud.jpg" alt="עמוד הסלע בשמורת נחל עמוד">
+        <div class="exp-chips"><span class="exp-chip dist">כ-15 דק׳ נסיעה</span><span class="exp-chip">טבע</span></div>
+        <div class="exp-body">
+          <h3>שמורת נחל עמוד</h3>
+          <p>קניון מעיינות עם מצוקים עוטי טחב, בריכות צוננות ועמוד סלע ענק שנתן לנחל את שמו — מהמסלולים היפים בגליל, דקות מהבית.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="heritage">
+        <img loading="lazy" src="img/exp/rosh-pina.jpg" alt="סמטה מרוצפת אבן בראש פינה העתיקה">
+        <div class="exp-chips"><span class="exp-chip dist">כ-15 דק׳ נסיעה</span><span class="exp-chip">מורשת</span></div>
+        <div class="exp-body">
+          <h3>ראש פינה העתיקה</h3>
+          <p>סמטאות מרוצפות אבן של המושבה מ-1882 בחסות הברון רוטשילד, שהפכו למוזיאון פתוח של גלריות, בתי קפה וסדנאות — על רקע הרי הגליל.</p>
+        </div>
+      </article>
+
+      <article class="exp-card" data-cat="nature">
+        <img loading="lazy" src="img/exp/ein-zeitim.jpg" alt="עתיקות בית הכנסת נבוריא ביער ביריה">
+        <div class="exp-chips"><span class="exp-chip dist">כ-15 דק׳ נסיעה</span><span class="exp-chip">טבע</span></div>
+        <div class="exp-body">
+          <h3>עין זיתים ובית הכנסת נבוריא</h3>
+          <p>בין אורנים וצל קריר, מעיינות קרים מבעבעים מתוך סלע גיר לבן, ולצידם עתיקות בית כנסת בן 1,500 שנה — פינת פיקניק נהדרת למשפחות.</p>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="exp-note">ועוד, במרחק הליכה: <b>נרות צפת</b> (נרות דבש ופסלי שעווה בעבודת יד) · <b>גלריית שבע חיה</b> (מופע נפחות זכוכית חי) · <b>יקב צפת העתיקה</b> (יקב בוטיק במרתף אבן בן 500 שנה) · <b>חדר חידות צפת</b> (חדר בריחה בבניין בן 700 שנה, גם לקבוצה של 40). המרחקים מקורבים — נשמח להמליץ ולתכנן לכם ימים שלמים בסביבה.</p>
+  </div>
+</section>
+
 <!-- ========== PRICING / INQUIRY ========== -->
 <section class="pricing-section" id="pricing">
   <div class="wrap pricing-grid">
@@ -619,6 +827,10 @@
 <footer>
   <p><strong>וילת רוקס · צפת</strong></p>
   <p>רחוב הפלמ״ח 68, צפת · שרית · <a href="tel:+972544484285">054-448-4285</a> · <a href="https://wa.me/972544484285" target="_blank" rel="noopener">וואטסאפ</a></p>
+  <details style="max-width:760px;margin:1.6rem auto 0;text-align:start;font-size:.78rem;opacity:.6">
+    <summary style="cursor:pointer;text-align:center;opacity:.8">קרדיט תמונות אזור (ויקישיתוף)</summary>
+    <p style="margin-top:.7rem;line-height:1.7">תמונות אזור צפת והגליל בקטע "חוויות" באדיבות תורמי Wikimedia Commons, ברישיונות CC: רובע האמנים — GMM (CC BY 3.0) · בתי הכנסת — Roy Lindman (CC BY-SA 3.0) · בית העלמין — Farouk (CC BY-SA 4.0) · גן המצודה — Almog (נחלת הכלל) · מדרחוב — Rakoon (CC0) · מחלבת המאירי — David Gulyaev Hakohen (CC BY-SA 4.0) · האר"י האשכנזי — Berm2b3a (CC BY-SA 4.0) · דלת הגלריה ובית התערוכה — PikiWiki Israel (CC BY 2.5) · כליזמרים — TheStriker (CC BY-SA 4.0) · מירון — Davidbena (CC BY-SA 4.0) · ביריה — Iscander (CC BY-SA 3.0) · נחל עמוד — Matan2119 (CC BY-SA 3.0) · ראש פינה — PikiWiki Israel (CC BY 2.5) · נבוריא — Bukvoed (נחלת הכלל).</p>
+  </details>
   <p style="margin-top:1.4rem;font-size:.85rem;opacity:.65">© <span id="yr"></span> כל הזכויות שמורות.</p>
 </footer>
 
@@ -651,6 +863,21 @@
     entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
   },{threshold:.12});
   document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // experiences filter
+  (function(){
+    const filters = document.getElementById('expFilters');
+    if(!filters) return;
+    const cards = Array.from(document.querySelectorAll('#expGrid .exp-card'));
+    filters.addEventListener('click', e=>{
+      const btn = e.target.closest('.exp-filter');
+      if(!btn) return;
+      filters.querySelectorAll('.exp-filter').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      cards.forEach(c=>{ c.classList.toggle('hide', f!=='all' && c.dataset.cat!==f); });
+    });
+  })();
 
   // lightbox
   const lb = document.getElementById('lb');
